@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-4244510-controller-playstation",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "4244510",
+    "name": "Pratfall"
+  },
+  "name": "Pratfall",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "using Vulkan",
+      "executable": "Pratfall.exe",
+      "working_directory": "",
+      "arguments": "--steam --rendering-driver vulkan"
+    }
+  ],
+  "arguments": "--rendering-driver vulkan",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "godot,d3d12,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "playstation",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Pratfall.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller PlayStation controller",
+    "tested_kit": "0.36",
+    "tested_firmware": "12.60",
+    "tested_date": "2026-11-28",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
