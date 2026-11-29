@@ -1,0 +1,28 @@
+{
+  "recipe_id": "community-steam-289070-dx11-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "289070",
+    "name": "Sid Meier's Civilization VI"
+  },
+  "name": "Sid Meier's Civilization VI",
+  "defaults": {
+    "program": "Base/Binaries/Win64Steam/CivilizationVI.exe",
+    "controller": "keyboard",
+    "controller_preset": "mouse",
+    "pointer_stick": "left_stick"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "DX11, Mouse preset",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The default DX12 program freezes on the 2K terms screen. The game has no controller support, so the Mouse preset drives it.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
