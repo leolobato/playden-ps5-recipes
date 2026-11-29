@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-steam-31280-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "31280",
+    "name": "Poker Night at the Inventory (2010 Original Version)"
+  },
+  "name": "Poker Night at the Inventory (2010 Original Version)",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_preset": "mouse",
+    "pointer_stick": "left_stick"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Mouse preset",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The game has no controller support, so the Mouse preset drives it: the left stick moves the pointer and R2 clicks.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
