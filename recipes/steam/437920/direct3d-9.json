@@ -1,0 +1,41 @@
+{
+  "recipe_id": "community-steam-437920-direct3d-9",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "437920",
+    "name": "Tricky Towers"
+  },
+  "name": "Tricky Towers",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "TrickyTowers.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d9 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-legacy5,d3d11,d3d9,dxgi,opengl",
+  "defaults": {},
+  "locked": [],
+  "executable": "TrickyTowers.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Direct3D 9",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The game was built with Direct3D 9 shaders only, so with Playden's -force-d3d11 it stops with \"Failed to initialize player: InitializeEngineGraphics failed\". Required arguments -force-d3d9 starts it; menus and single player work with the controller.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
