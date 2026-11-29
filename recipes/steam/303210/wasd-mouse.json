@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-steam-303210-wasd-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "303210",
+    "name": "The Beginner's Guide"
+  },
+  "name": "The Beginner's Guide",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "WASD and mouse",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The game ignores the controller. Left stick walks (W A S D), right stick looks and moves the menu pointer, R2 clicks (hold it a moment in the menu), Cross is Space, Triangle is E (use).",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
