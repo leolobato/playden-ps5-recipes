@@ -1,0 +1,24 @@
+{
+  "recipe_id": "community-steam-861540-opengl",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "861540",
+    "name": "Dicey Dungeons"
+  },
+  "name": "Dicey Dungeons",
+  "graphics": "opengl",
+  "defaults": {},
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "OpenGL",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The game draws with OpenGL. With Playden's default graphics it plays its music but never shows a picture. Tested to the intro scene with a DualSense. The first-start language screen moves one row per press; press Up from English to reach Play.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
