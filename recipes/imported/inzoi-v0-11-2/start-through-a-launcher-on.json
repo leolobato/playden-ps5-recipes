@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-imported-inzoi-v0-11-2-start-through-a-launcher-on",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "inzoi-v0-11-2",
+    "name": "inZOI.v0.11.2"
+  },
+  "name": "inZOI.v0.11.2",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "inZOI.exe",
+      "executable": "game/inZOI.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "game/inZOI.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on",
+    "tested_kit": "0.36",
+    "tested_firmware": "10.01",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
