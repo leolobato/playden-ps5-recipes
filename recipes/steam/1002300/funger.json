@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-1002300-funger",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1002300",
+    "name": "Fear & Hunger"
+  },
+  "name": "Fear & Hunger",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Game.exe",
+      "executable": "Game.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "--single-process --in-process-gpu --no-sandbox --disable-gpu-sandbox --disable-breakpad --js-flags=--max-old-space-size=1024",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "nwjs,d3d11,d3d9,dxgi",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = key:f4;r3 = key:f5;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = pad:start;create = pad:back;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Game.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Funger",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "L3 = Toggle Fullscreen; R3 = Reset",
+    "author": "💀Cubones💀",
+    "contributors": []
+  }
+}
