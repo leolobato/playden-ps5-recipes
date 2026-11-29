@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-steam-34270-classic-keyboard",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "34270",
+    "name": "SEGA Mega Drive & Genesis Classics"
+  },
+  "name": "SEGA Mega Drive & Genesis Classics",
+  "defaults": {
+    "program": "SEGAGenesisClassics.exe",
+    "controller": "keyboard",
+    "controller_layout": "cross = key:s;circle = key:d;square = key:a;triangle = key:escape;l1 = key:q;r1 = key:e;l2 = key:w;r2 = key:enter;l3 = key:shift;r3 = key:tab;up = key:up;down = key:down;left = key:left;right = key:right;options = key:enter;create = key:escape;touchpad_left = key:escape;touchpad_right = key:enter;left_stick = keys;left_stick_keys = up,down,left,right;right_stick = mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Classic program, keyboard layout",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "Playden's default SEGAGameRoom.exe (the 3D room) crashes in Media Foundation on its intro video and stays black. SEGAGenesisClassics.exe, the classic front end, runs, but it reads only the keyboard: the D-pad and left stick send the arrow keys, Options and R2 are Enter (Start), Square/Cross/Circle are A/S/D (the A, B and C buttons), Triangle is Esc (the save and game menu). Tested with Gunstar Heroes.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
