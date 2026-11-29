@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-steam-320-win64",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "320",
+    "name": "Half-Life 2: Deathmatch"
+  },
+  "name": "Half-Life 2: Deathmatch",
+  "defaults": {
+    "program": "hl2mp_win64.exe",
+    "button.touchpad": "mouse_left",
+    "pointer_stick": "right_stick"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "64-bit program, menu pointer",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "Playden's default hl2mp.exe (32-bit) closes about a second after it starts; hl2mp_win64.exe runs. The main menu takes the D-pad, but the Create Server and server browser windows need the pointer: the right stick moves it and the touchpad clicks. Tested offline with Create Server and a local match; no internet servers are listed.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
