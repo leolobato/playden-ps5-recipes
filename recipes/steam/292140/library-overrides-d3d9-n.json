@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-292140-library-overrides-d3d9-n",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "292140",
+    "name": "FINAL FANTASY XIII-2"
+  },
+  "name": "FINAL FANTASY XIII-2",
+  "launch_entries": [
+    {
+      "id": "game",
+      "label": "Final Fantasy XIII-2",
+      "executable": "alba_data/prog/win/bin/ffxiii2img.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-FullScreenMode=Force {resolution} -Shadow=4096 -MSAA=4",
+  "resolution_arguments": "-Width={w} -Height={h}",
+  "dll_overrides": "d3d9=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "registry": {
+    "Software\\Wine\\AppDefaults\\ffxiii2img.exe\\Direct3D": {
+      "VideoMemorySize": "4096"
+    }
+  },
+  "executable": "alba_data/prog/win/bin/ffxiii2img.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Library overrides d3d9=n",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "Use this for ff13 and ff13-2 ",
+    "author": "",
+    "contributors": []
+  }
+}
