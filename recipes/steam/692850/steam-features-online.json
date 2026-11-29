@@ -1,0 +1,25 @@
+{
+  "recipe_id": "community-steam-692850-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "692850",
+    "name": "Bloodstained: Ritual of the Night"
+  },
+  "name": "Bloodstained: Ritual of the Night",
+  "defaults": {
+    "steam_features": "online"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "With offline emulation the title screen stays on Loading… after its Epic Online Services sign-in fails. Online signs in to Steam and the game starts.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
