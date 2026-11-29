@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-steam-113200-wasd-arrows",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "113200",
+    "name": "The Binding of Isaac"
+  },
+  "name": "The Binding of Isaac",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = key:up;down = key:down;left = key:left;right = key:right;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Left stick moves, D-pad shoots",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "The original Flash game is keyboard-only. The left stick sends W A S D (move), the D-pad sends the arrow keys (shoot), Cross is Space (item, menus), Triangle is E (bomb), Options is Esc.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
