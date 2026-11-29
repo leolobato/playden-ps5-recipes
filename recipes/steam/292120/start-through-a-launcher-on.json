@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-292120-start-through-a-launcher-on",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "292120",
+    "name": "FINAL FANTASY XIII"
+  },
+  "name": "FINAL FANTASY XIII",
+  "launch_entries": [
+    {
+      "id": "game",
+      "label": "Final Fantasy XIII",
+      "executable": "white_data/prog/win/bin/ffxiiiimg.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-FullScreenMode=Force {resolution} -Shadow=4096 -MSAA=4",
+  "resolution_arguments": "-Width={w} -Height={h}",
+  "dll_overrides": "d3d9=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "defaults": {
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "registry": {
+    "Software\\Wine\\AppDefaults\\ffxiiiimg.exe\\Direct3D": {
+      "VideoMemorySize": "4096"
+    }
+  },
+  "executable": "white_data/prog/win/bin/ffxiiiimg.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
