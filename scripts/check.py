@@ -87,8 +87,8 @@ SETTINGS_ONLY_REFUSED_DEFAULTS = ("arguments", "extra_arguments", "dll_overrides
 # Game settings rows a format 1 recipe keeps in its own fields instead.
 PROGRAM_DEFAULTS = ("program", "program_folder", "program_arguments", "arguments", "extra_arguments", "dll_overrides")
 # Every setting id a recipe may name, with the first Playden release that reads it ("" for rows from before Playden
-# tracked it): settings-since.json at the repository root, a copy of Playden's docs/settings-since.json
-# (community_recipe_check --settings-since).
+# tracked it), and under "choices" the values added to a row after it shipped, with theirs: settings-since.json at the
+# repository root, a copy of Playden's docs/settings-since.json (community_recipe_check --settings-since).
 SETTINGS_SINCE = "settings-since.json"
 RELEASE_VERSION = re.compile(r"^(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})\Z")
 # Words in a checker flag that mean the same thing.
@@ -334,14 +334,23 @@ def check_content(result, raw):
 
 
 def read_settings_since(path):
-    """{setting id: since} from a settings-since.json; refuses a file that isn't one."""
+    """{setting id: since} from a settings-since.json, plus {"<setting id>=<value>": since} for each value under
+    "choices" (no setting id has "="); refuses a file that isn't one."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     settings = data.get("settings") if isinstance(data, dict) and type(data.get("format_version")) is int and \
         data.get("format_version") == 1 else None
-    if not isinstance(settings, dict) or not all(
-            isinstance(since, str) and (since == "" or RELEASE_VERSION.match(since)) for since in settings.values()):
+    choices = data.get("choices", {}) if isinstance(data, dict) else None
+    release = lambda since: isinstance(since, str) and (since == "" or RELEASE_VERSION.match(since))
+    if not isinstance(settings, dict) or not all(release(since) for since in settings.values()) or \
+            not isinstance(choices, dict) or not all(
+                name in settings and isinstance(values, dict) and all(release(since) for since in values.values())
+                for name, values in choices.items()):
         raise ValueError("%s is not format_version 1 with release versions like 0.13.0" % SETTINGS_SINCE)
-    return settings
+    table = dict(settings)
+    for name, values in choices.items():
+        for value, since in values.items():
+            table["%s=%s" % (name, value)] = since
+    return table
 
 
 def settings_since(repo=REPO):
@@ -354,9 +363,11 @@ def release_key(version):
 
 
 def min_playden(data, since):
-    """The newest `since` among the rows the recipe's defaults name: the oldest Playden that reads it, or ""."""
+    """The newest `since` among the rows the recipe's defaults name and the values it sets them to: the oldest Playden
+    that reads it, or ""."""
     defaults = data.get("defaults") if isinstance(data.get("defaults"), dict) else {}
-    versions = [since[name] for name in defaults if since.get(name)]
+    keys = list(defaults) + ["%s=%s" % (name, value) for name, value in defaults.items() if isinstance(value, str)]
+    versions = [since[key] for key in keys if since.get(key)]
     return max(versions, key=release_key) if versions else ""
 
 

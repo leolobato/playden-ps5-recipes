@@ -87,11 +87,24 @@ class ContentTest(CheckTestCase):
                          "0.13.10")
         self.assertEqual(check.min_playden({}, since), "")
 
+    def test_min_playden_counts_values_added_later(self):
+        bad = self.repo.root / "since.json"
+        bad.write_text('{"format_version": 1, "settings": {"resolution": "", "refresh": ""}, '
+                       '"choices": {"resolution": {"1152x864": "0.13.0"}}}', encoding="utf-8")
+        since = check.read_settings_since(bad)
+        self.assertEqual(check.min_playden({"defaults": {"resolution": "1152x864"}}, since), "0.13.0")
+        self.assertEqual(check.min_playden({"defaults": {"resolution": "1920x1080", "refresh": "120"}}, since), "")
+        # The copy in this repository lists the 4:3 resolutions.
+        self.assertEqual(check.min_playden({"defaults": {"resolution": "1024x768"}}, check.settings_since()), "0.13.0")
+
     def test_settings_since_refuses_a_bad_file(self):
         bad = self.repo.root / "since.json"
         for text in ('{"format_version": 2, "settings": {}}', '{"format_version": 1, "settings": {"a": "0.13"}}',
                      '{"format_version": 1, "settings": {"a": 13}}', '[]', '{"format_version": true, "settings": {}}',
-                     '{"format_version": 1.0, "settings": {}}'):
+                     '{"format_version": 1.0, "settings": {}}',
+                     '{"format_version": 1, "settings": {"a": ""}, "choices": {"b": {"x": "0.13.0"}}}',
+                     '{"format_version": 1, "settings": {"a": ""}, "choices": {"a": {"x": "0.13"}}}',
+                     '{"format_version": 1, "settings": {"a": ""}, "choices": {"a": "0.13.0"}}'):
             bad.write_text(text, encoding="utf-8")
             with self.assertRaises(ValueError):
                 check.read_settings_since(bad)
