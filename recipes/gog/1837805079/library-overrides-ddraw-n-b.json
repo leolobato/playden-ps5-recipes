@@ -34,7 +34,7 @@
   "executable": "Kain.exe",
   "community": {
     "format_version": 1,
-    "title": "Library overrides ddraw=n,b, OpenGL",
+    "title": "ddraw override, OpenGL and a keyboard layout",
     "tested_kit": "0.36",
     "tested_firmware": "13.60",
     "tested_date": "2026-11-29",
