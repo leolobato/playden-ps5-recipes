@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-gog-1837805079-library-overrides-ddraw-n-b",
+  "recipe_version": 1,
+  "game": {
+    "store": "gog",
+    "key": "1837805079",
+    "name": "Blood Omen: Legacy of Kain"
+  },
+  "name": "Blood Omen: Legacy of Kain",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Blood Omen: Legacy of Kain",
+      "executable": "Kain.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "ddraw=n,b",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "d3d9,ddraw,watcom",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:shift;circle = key:ctrl;square = key:alt;triangle = key:f2;l1 = key:f5;r1 = key:f3;l2 = key:f6;r2 = key:f4;l3 = none;r3 = none;up = key:up;down = key:down;left = key:left;right = key:right;options = key:f1;create = none;touchpad_left = key:f7;touchpad_right = none;left_stick = keys;left_stick_keys = w,s,a,d;left_stick_deadzone = 20;right_stick = none",
+    "cpu": "translator",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Kain.exe",
+  "community": {
+    "format_version": 1,
+    "title": "ddraw override, OpenGL and a keyboard layout",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-29",
+    "status": "untested",
+    "notes": "",
+    "author": "💀Cubones💀",
+    "contributors": []
+  }
+}
