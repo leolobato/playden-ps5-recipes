@@ -1,0 +1,25 @@
+{
+  "recipe_id": "community-steam-10680-touchpad-hold-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "10680",
+    "name": "Aliens vs. Predator"
+  },
+  "name": "Aliens vs. Predator",
+  "defaults": {
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Touchpad hold for the controller option",
+    "tested_kit": "0.37",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-11-30",
+    "status": "works",
+    "notes": "The game ignores the controller until its Use Game Pad option is on. Once: hold the touchpad for 2 seconds, open Options › Control with the left stick and Cross, set Use Game Pad to ON, then hold the touchpad again. The game keeps the choice.",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
