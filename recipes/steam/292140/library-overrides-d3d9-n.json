@@ -35,7 +35,7 @@
   "executable": "alba_data/prog/win/bin/ffxiii2img.exe",
   "community": {
     "format_version": 1,
-    "title": "Library overrides d3d9=n",
+    "title": "DXVK for Direct3D 9, 4 GB video memory",
     "tested_kit": "0.36",
     "tested_firmware": "13.60",
     "tested_date": "2026-11-29",
