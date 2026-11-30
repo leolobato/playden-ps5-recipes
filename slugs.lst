@@ -2,6 +2,7 @@ steam/70 right-stick-pointer
 steam/220 menu-pointer
 steam/240 win64
 steam/240 works-with-lan
+steam/320 win64
 steam/400 menu-pointer
 steam/440 steam-features-online
 steam/500 menu-pointer
@@ -22,7 +23,9 @@ steam/12210 gtaiv-patch-only
 steam/20920 program-witcher2-exe
 steam/22370 baseline
 steam/24240 mouse
+steam/31280 mouse
 steam/32370 keyboard-and-mouse-mapping
+steam/34270 classic-keyboard
 steam/35720 game-program
 steam/40700 vkd3d-proton
 steam/46560 dgvoodoocpl-exe-frame-limit-60
@@ -85,9 +88,11 @@ steam/389140 steam-features-online
 steam/391220 start-through-a-launcher-on
 steam/391540 arrow-keys
 steam/405640 mouse-preset
+steam/409160 controller-layout-custom
 steam/412830 game-program
 steam/413150 for-u-guys-have-fun
 steam/427520 mouse
+steam/437920 direct3d-9
 steam/460810 steam-features-online
 steam/473770 steam-features-online-playstatio
 steam/474960 steam-settings-change-to-local
@@ -115,6 +120,7 @@ steam/782330 vulkan
 steam/803330 through-its-launcher
 steam/829280 ps4-controls-4k-graphics
 steam/853770 playstation-controller
+steam/861540 opengl
 steam/868520 steam-features-online
 steam/870780 recipe
 steam/976310 steam-emulator-game-s-library
@@ -196,6 +202,7 @@ steam/3743790 game-program
 steam/3744100 keyboard-and-mouse-mapping
 steam/3794610 playstation-controller
 steam/3850550 steam-features-online-mouse-pres
+steam/4244510 controller-playstation
 steam/4262460 steam-features-online
 steam/4312190 gamepad-preset-playstation-contr
 steam/4358690 playstation-controller
