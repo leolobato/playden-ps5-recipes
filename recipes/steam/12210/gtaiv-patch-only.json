@@ -24,15 +24,18 @@
   "prefix": "game",
   "graphics": "dxvk",
   "detected": "d3d10,d3d9,dxgi",
-  "defaults": {},
+  "defaults": {
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
   "locked": [],
   "executable": "GTAIV/GTAIV.exe",
   "community": {
     "format_version": 1,
     "title": "GTAIV Patch ONLY",
-    "tested_kit": "0.21",
+    "tested_kit": "0.36",
     "tested_firmware": "13.60",
-    "tested_date": "2026-11-09",
+    "tested_date": "2026-12-01",
     "status": "works",
     "notes": "For use with the playden patch from the discord",
     "author": "isaacm080",
