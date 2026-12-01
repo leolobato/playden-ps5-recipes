@@ -21,6 +21,7 @@ steam/10090 mouse
 steam/10180 mouse
 steam/12210 gtaiv-patch-only
 steam/20920 program-witcher2-exe
+steam/21690 steam-features-online
 steam/22370 baseline
 steam/24240 mouse
 steam/31280 mouse
@@ -29,6 +30,7 @@ steam/34270 classic-keyboard
 steam/35720 game-program
 steam/40700 vkd3d-proton
 steam/46560 dgvoodoocpl-exe-frame-limit-60
+steam/49520 steam-features-online
 steam/57640 mouse
 steam/63660 opengl
 steam/65800 through-its-launcher
@@ -65,12 +67,15 @@ steam/244430 mouse
 steam/250320 mouse
 steam/250900 repentance-plus
 steam/251570 7-days-exe
+steam/254700 direct3d-12-vkd3d-proton
 steam/260730 4-cpu-cores-32-bit-translator-mo
 steam/261640 playstation-controller
 steam/274520 120hz-left-stick-pointer
 steam/278360 game-program
 steam/289070 dx11-mouse
 steam/292030 steam-features-online
+steam/292120 start-through-a-launcher-on
+steam/292140 library-overrides-d3d9-n
 steam/303210 wasd-mouse
 steam/319510 five-nights-at-freddy-s
 steam/339340 steam-emulator-game-s-library-mo
@@ -124,6 +129,7 @@ steam/861540 opengl
 steam/868520 steam-features-online
 steam/870780 recipe
 steam/976310 steam-emulator-game-s-library
+steam/1002300 funger
 steam/1010750 steam-features-online
 steam/1015500 gamepad-preset
 steam/1026680 launcher
@@ -218,6 +224,7 @@ steam/5267440 works-online
 steam/5472090 playstation-controller
 gog/1325415523 opengl
 gog/1423049311 cyberpunk2077-exe-program-folder
+gog/1837805079 library-overrides-ddraw-n-b
 gog/1882554410 playstation-controller
 imported/7-zip benchmark
 imported/anime-stardust-ultimate-v5 controller-keyboard-and-mouse
