@@ -33,7 +33,7 @@
   "executable": "eos_bootstrapper.exe",
   "community": {
     "format_version": 1,
-    "title": "Start through a launcher on, 3840×2160",
+    "title": "Start through a launcher (eos_bootstrapper.exe)",
     "tested_kit": "0.38",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-02",
