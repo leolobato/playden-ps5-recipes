@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-imported-pokemon-reborn-reborn",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "pokemon-reborn",
+    "name": "Pokemon Reborn"
+  },
+  "name": "Pokemon Reborn",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "Reborn.exe",
+      "executable": "Reborn.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "button.touchpad": "none",
+    "controller": "playstation",
+    "refresh": "120",
+    "resolution": "3840x2160",
+    "scaling": "stretch",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Reborn.exe",
+  "community": {
+    "format_version": 1,
+    "title": "OpenGL, PlayStation controller",
+    "tested_kit": "0.38",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-02",
+    "status": "works",
+    "notes": "",
+    "author": "Thefurrygamer95",
+    "contributors": []
+  }
+}
