@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-imported-quarantine-zone-the-last-check-v2-1-6-2804-ps5-controller-linked-recipe",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "quarantine-zone-the-last-check-v2-1-6-2804",
+    "name": "Quarantine.Zone.The.Last.Check.v2.1.6.2804"
+  },
+  "name": "Quarantine.Zone.The.Last.Check.v2.1.6.2804",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "QZSim.exe",
+      "executable": "Quarantine.Zone.The.Last.Check.v2.1.6.2804/QZSim.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = pad:start;create = mouse:left;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "d3d12": "vkd3d-proton",
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Quarantine.Zone.The.Last.Check.v2.1.6.2804/QZSim.exe",
+  "community": {
+    "format_version": 1,
+    "title": "DirectX 12, mouse click on Create",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.20",
+    "tested_date": "2026-11-30",
+    "status": "works",
+    "notes": "If you get stuck, hold the touchpad for the mouse, then switch back.",
+    "author": "MrDucky",
+    "contributors": []
+  }
+}
