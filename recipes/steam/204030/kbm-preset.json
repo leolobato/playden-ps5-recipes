@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-204030-kbm-preset",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "204030",
+    "name": "Fable - The Lost Chapters"
+  },
+  "name": "Fable - The Lost Chapters",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Fable.exe",
+      "executable": "Fable.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d9",
+  "defaults": {
+    "controller": "keyboard",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "Fable.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Keyboard and mouse controls, touchpad for the mouse",
+    "tested_kit": "0.38",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-02",
+    "status": "works",
+    "notes": "",
+    "author": "TestixularTorsion",
+    "contributors": []
+  }
+}
