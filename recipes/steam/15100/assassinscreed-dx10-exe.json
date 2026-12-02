@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-15100-assassinscreed-dx10-exe",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "15100",
+    "name": "Assassin's Creed"
+  },
+  "name": "Assassin's Creed",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "AssassinsCreed_Dx10.exe",
+      "executable": "AssassinsCreed_Dx10.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d10,d3d9,dxgi,steam-stub",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:shift;square = mouse:left;triangle = key:e;l1 = key:f;r1 = mouse:right;l2 = key:f;r2 = mouse:right;l3 = none;r3 = key:c;up = key:3;down = key:1;left = key:4;right = key:2;options = key:escape;create = none;touchpad_left = none;touchpad_right = none;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "AssassinsCreed_Dx10.exe",
+  "community": {
+    "format_version": 1,
+    "title": "AssassinsCreed_Dx10.exe",
+    "tested_kit": "0.39",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-02",
+    "status": "works",
+    "notes": "",
+    "author": "Leo Lobato",
+    "contributors": []
+  }
+}
