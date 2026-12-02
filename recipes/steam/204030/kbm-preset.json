@@ -33,7 +33,7 @@
   "executable": "Fable.exe",
   "community": {
     "format_version": 1,
-    "title": "KBM preset",
+    "title": "Keyboard and mouse controls, touchpad for the mouse",
     "tested_kit": "0.38",
     "tested_firmware": "13.42",
     "tested_date": "2026-12-02",
