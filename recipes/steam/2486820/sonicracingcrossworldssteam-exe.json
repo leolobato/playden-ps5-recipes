@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-steam-2486820-sonicracingcrossworldssteam-exe",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2486820",
+    "name": "Sonic Racing: CrossWorlds"
+  },
+  "name": "Sonic Racing: CrossWorlds",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "SonicRacingCrossWorldsSteam.exe",
+      "executable": "UNION/Binaries/Win64/SonicRacingCrossWorldsSteam.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx11",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal",
+  "defaults": {
+    "controller": "playstation",
+    "refresh": "120",
+    "start_through_launcher": "on",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "UNION/Binaries/Win64/SonicRacingCrossWorldsSteam.exe",
+  "community": {
+    "format_version": 1,
+    "title": "SonicRacingCrossWorldsSteam.exe",
+    "tested_kit": "0.39",
+    "tested_firmware": "12.40",
+    "tested_date": "2026-12-03",
+    "status": "works",
+    "notes": "",
+    "author": "Kunkulada",
+    "contributors": []
+  }
+}
