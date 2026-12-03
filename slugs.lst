@@ -41,6 +41,7 @@ steam/105600 game-program
 steam/108600 frame-limit-60
 steam/108800 program-crysis2-exe
 steam/113200 wasd-arrows
+steam/204030 kbm-preset
 steam/208200 gamepad
 steam/212680 mouse
 steam/212910 steam-features-online
@@ -48,6 +49,7 @@ steam/213610 program-sonic2app-exe
 steam/215530 through-its-launcher
 steam/219890 mouse-preset
 steam/219950 mouse-preset
+steam/220700 controller-layout-custom
 steam/223470 steam-features-game-s-own-files
 steam/223510 miasmata-ps5
 steam/227300 steam-features-online
@@ -197,6 +199,7 @@ steam/2950340 years-1-4
 steam/2950340 years-5-7
 steam/3047070 playstation-controller
 steam/3199360 gamepad-preset-playstation-contr
+steam/3240220 grand-theft-auto-v-enhanced
 steam/3241660 steam-features-online
 steam/3271280 steam-features-online
 steam/3419520 steam-features-online
@@ -226,6 +229,7 @@ gog/1325415523 opengl
 gog/1423049311 cyberpunk2077-exe-program-folder
 gog/1837805079 library-overrides-ddraw-n-b
 gog/1882554410 playstation-controller
+gog/2037689757 start-through-a-launcher-on-3840
 imported/7-zip benchmark
 imported/anime-stardust-ultimate-v5 controller-keyboard-and-mouse
 imported/black-mesa 3840-2160-controller-layout
@@ -250,7 +254,9 @@ imported/naruto-x-boruto-ultimate-ninja-storm-connections default-settings
 imported/paratopic-overdub controller-preset-gamepad
 imported/party-panic controller-preset-gamepad
 imported/pgr2 saca
+imported/pokemon-reborn reborn
 imported/prime95 offline
+imported/quarantine-zone-the-last-check-v2-1-6-2804 ps5-controller-linked-recipe
 imported/resident-evil-3-remake 2560-1440-120-hz-on
 imported/rush-the-rock projectr
 imported/ryse-son-of-rome 3840-2160-frame-generation-2
