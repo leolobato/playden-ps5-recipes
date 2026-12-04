@@ -19,7 +19,10 @@ steam/7940 start-through-a-launcher-on-3840
 steam/9050 wasd-mouse-layout
 steam/10090 mouse
 steam/10180 mouse
+steam/10680 touchpad-hold-mouse
 steam/12210 gtaiv-patch-only
+steam/15100 assassinscreed-dx10-exe
+steam/18040 touchpad-hold-mouse
 steam/20920 program-witcher2-exe
 steam/21690 steam-features-online
 steam/22370 baseline
@@ -80,6 +83,7 @@ steam/292120 start-through-a-launcher-on
 steam/292140 library-overrides-d3d9-n
 steam/303210 wasd-mouse
 steam/319510 five-nights-at-freddy-s
+steam/333600 steam-features-online
 steam/339340 steam-emulator-game-s-library-mo
 steam/339800 mouse
 steam/346900 mouse-preset
@@ -176,6 +180,7 @@ steam/1748620 120-hz-on
 steam/1782210 steam-features-online-opengl
 steam/1782460 3840-2160
 steam/1813430 to-launch-game-properly
+steam/1817230 drm-system-calls
 steam/1875580 vkd3d
 steam/2103140 steam-features-online
 steam/2111190 vkd3d
@@ -185,6 +190,7 @@ steam/2333000 silver-pines
 steam/2400430 steam-features-online-reported-a
 steam/2424420 controller-playstation
 steam/2475490 steam-features-online
+steam/2486820 sonicracingcrossworldssteam-exe
 steam/2499990 steam-features-online
 steam/2567870 touchpad-hold-switch-to-mouse
 steam/2615540 program-arguments-dx11
@@ -225,6 +231,7 @@ steam/4841090 own-steam-files
 steam/5186670 gamepad-preset
 steam/5267440 works-online
 steam/5472090 playstation-controller
+gog/1207658747 pop-sot-gog-version
 gog/1325415523 opengl
 gog/1423049311 cyberpunk2077-exe-program-folder
 gog/1837805079 library-overrides-ddraw-n-b
