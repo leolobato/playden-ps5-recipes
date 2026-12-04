@@ -1,0 +1,25 @@
+{
+  "recipe_id": "community-steam-1817230-drm-system-calls",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1817230",
+    "name": "Hi-Fi RUSH"
+  },
+  "name": "Hi-Fi RUSH",
+  "defaults": {
+    "syscall_dispatch": "on"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "DRM system calls on",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-04",
+    "status": "works",
+    "notes": "Hi-Fi RUSH uses Denuvo, but its Steam page doesn't say so, so Automatic leaves DRM system calls off and the game closes at start (CE-108255-1). Needs kstuff-ng with Syscall User Dispatch loaded in place of kstuff.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
