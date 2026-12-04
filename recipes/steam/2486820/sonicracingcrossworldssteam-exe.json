@@ -16,16 +16,16 @@
       "arguments": ""
     }
   ],
-  "arguments": "-dx11",
+  "arguments": "",
   "resolution_arguments": "",
-  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
   "architecture": "pe64",
   "runtime": "wine-wow64",
   "prefix": "game",
   "graphics": "dxvk",
-  "detected": "unreal",
+  "detected": "d3d11,d3d12,d3d9,dxgi,vulkan",
   "defaults": {
-    "controller": "playstation",
+    "d3d12": "vkd3d-proton",
     "refresh": "120",
     "start_through_launcher": "on",
     "steam_features": "online"
@@ -35,11 +35,11 @@
   "community": {
     "format_version": 1,
     "title": "DirectX 11 through the launcher, Steam features Online",
-    "tested_kit": "0.39",
+    "tested_kit": "0.41",
     "tested_firmware": "12.40",
-    "tested_date": "2026-12-03",
+    "tested_date": "2026-12-04",
     "status": "works",
-    "notes": "Denuvo game: needs Playden 0.13.0-beta.2 or newer and kstuff-ng with Syscall User Dispatch loaded in place of kstuff (see Playden 0.13.0-beta.1's release notes).",
+    "notes": "",
     "author": "Kunkulada",
     "contributors": []
   }
