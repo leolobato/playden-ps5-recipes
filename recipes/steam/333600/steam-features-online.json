@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-333600-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "333600",
+    "name": "NEKOPARA Vol. 1"
+  },
+  "name": "NEKOPARA Vol. 1",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "nekopara_vol1.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d9,steam-stub",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = mouse:right;square = key:p;triangle = key:a;l1 = key:pageup;r1 = key:ctrl;l2 = key:l;r2 = key:s;l3 = mouse:middle;r3 = none;up = key:up;down = key:down;left = key:left;right = key:right;options = key:escape;create = none;touchpad_left = none;touchpad_right = none;left_stick = mouse;right_stick = none",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "nekopara_vol1.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online, keyboard and mouse controls",
+    "tested_kit": "0.39",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-04",
+    "status": "works",
+    "notes": "",
+    "author": "Downbread/lior",
+    "contributors": []
+  }
+}
