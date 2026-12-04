@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-1217060-start-through-a-launcher-on-2560",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1217060",
+    "name": "Gunfire Reborn"
+  },
+  "name": "Gunfire Reborn",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Gunfire Reborn.exe",
+      "executable": "Gunfire Reborn.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "playstation",
+    "framegen": "4",
+    "refresh": "120",
+    "resolution": "2560x1440",
+    "start_through_launcher": "on",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Gunfire Reborn.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on, 2560×1440",
+    "tested_kit": "0.41",
+    "tested_firmware": "12.20",
+    "tested_date": "2026-12-04",
+    "status": "broken",
+    "notes": "",
+    "author": "MClarieChan",
+    "contributors": []
+  }
+}
