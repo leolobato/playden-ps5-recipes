@@ -32,7 +32,7 @@
   "executable": "gpp.exe",
   "community": {
     "format_version": 1,
-    "title": "PoP:SoT - GOG version",
+    "title": "Game program directly (gpp.exe -007)",
     "tested_kit": "0.36",
     "tested_firmware": "7.40",
     "tested_date": "2026-12-03",
