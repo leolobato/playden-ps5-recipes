@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-gog-1207658747-pop-sot-gog-version",
+  "recipe_version": 1,
+  "game": {
+    "store": "gog",
+    "key": "1207658747",
+    "name": "Prince of Persia: The Sands of Time"
+  },
+  "name": "Prince of Persia: The Sands of Time",
+  "launch_entries": [
+    {
+      "id": "launch-2",
+      "label": "Prince of Persia - The Sands of Time",
+      "executable": "gpp.exe",
+      "working_directory": "",
+      "arguments": "-007"
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d8,d3d9",
+  "defaults": {
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "gpp.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Game program directly (gpp.exe -007)",
+    "tested_kit": "0.36",
+    "tested_firmware": "7.40",
+    "tested_date": "2026-12-03",
+    "status": "playable",
+    "notes": "",
+    "author": "decafale",
+    "contributors": []
+  }
+}
