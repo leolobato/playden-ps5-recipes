@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-285310-controller-keyboard-and-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "285310",
+    "name": "RollerCoaster Tycoon: Deluxe"
+  },
+  "name": "RollerCoaster Tycoon: Deluxe",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "RCT.EXE",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unknown",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_preset": "mouse",
+    "pointer_speed": "900",
+    "pointer_stick": "left_stick",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "RCT.EXE",
+  "community": {
+    "format_version": 1,
+    "title": "Controller Keyboard and mouse mapping",
+    "tested_kit": "0.38",
+    "tested_firmware": "13.40",
+    "tested_date": "2026-12-04",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
