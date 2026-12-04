@@ -34,7 +34,7 @@
   "executable": "UNION/Binaries/Win64/SonicRacingCrossWorldsSteam.exe",
   "community": {
     "format_version": 1,
-    "title": "SonicRacingCrossWorldsSteam.exe",
+    "title": "DirectX 11 through the launcher, Steam features Online",
     "tested_kit": "0.39",
     "tested_firmware": "12.40",
     "tested_date": "2026-12-03",
