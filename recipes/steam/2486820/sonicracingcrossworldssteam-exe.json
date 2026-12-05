@@ -39,7 +39,7 @@
     "tested_firmware": "12.40",
     "tested_date": "2026-12-04",
     "status": "works",
-    "notes": "",
+    "notes": "Denuvo game: needs Playden 0.13.0-beta.2 or newer and kstuff-ng with Syscall User Dispatch loaded in place of kstuff (see Playden 0.13.0-beta.1's release notes).",
     "author": "Kunkulada",
     "contributors": []
   }
