@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-epic-025bf6c6f8f54e9ba1853e2a81dfd896-bos-opengl-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "025bf6c6f8f54e9ba1853e2a81dfd896",
+    "name": "Fallout Tactics: Brotherhood of Steel"
+  },
+  "name": "Fallout Tactics: Brotherhood of Steel",
+  "graphics": "opengl",
+  "defaults": {
+    "controller_preset": "mouse",
+    "program": "Fallout Tactics English/BOS.exe"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "BOS.exe directly, OpenGL, Mouse preset",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "Epic's program is the Bethesda launcher. This recipe starts BOS.exe directly, so it gets none of Epic's arguments: BOS.exe stops at its Command Line Options message when it does. OpenGL draws the game; the default shows a grey screen. The Mouse preset moves the pointer with the left stick and clicks with Cross.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
