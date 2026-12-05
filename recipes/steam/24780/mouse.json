@@ -1,0 +1,28 @@
+{
+  "recipe_id": "community-steam-24780-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "24780",
+    "name": "SimCity 4 Deluxe"
+  },
+  "name": "SimCity 4 Deluxe",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_preset": "mouse",
+    "pointer_speed": "900",
+    "pointer_stick": "left_stick"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Mouse preset",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "The game is played with the mouse and has no pointer with the default settings. The Mouse preset moves the pointer with the left stick and clicks with Cross. The region view doesn't draw the pointer, but hovering highlights the city under it; the city view draws it. The picture is 4:3 with black bars.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}

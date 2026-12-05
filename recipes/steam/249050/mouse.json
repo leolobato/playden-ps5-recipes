@@ -1,0 +1,25 @@
+{
+  "recipe_id": "community-steam-249050-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "249050",
+    "name": "Dungeon of the ENDLESS™"
+  },
+  "name": "Dungeon of the ENDLESS™",
+  "defaults": {
+    "controller_preset": "mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Mouse preset",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "The game ignores the DualSense with the default settings. The Mouse preset moves the pointer with the left stick and clicks with Cross; tested through the first floor.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
