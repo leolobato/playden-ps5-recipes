@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-epic-b1b4e0b67a044575820cb5e63028dcae-english-launcher",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "b1b4e0b67a044575820cb5e63028dcae",
+    "name": "Fallout 3: Game of the Year Edition"
+  },
+  "name": "Fallout 3: Game of the Year Edition",
+  "defaults": {
+    "program": "Fallout 3 GOTY English/FalloutLauncherEpic.exe",
+    "start_through_launcher": "on"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "English launcher, Start through a launcher",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "Fallout3.exe started on its own closes at once on a first start. This recipe starts the English launcher, which has the Mouse preset: click OK on the two video hardware messages on the first start, then PLAY. The game then gets Game controls by itself.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}

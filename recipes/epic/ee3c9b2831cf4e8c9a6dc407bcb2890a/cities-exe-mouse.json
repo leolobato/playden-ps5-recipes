@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-epic-ee3c9b2831cf4e8c9a6dc407bcb2890a-cities-exe-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "ee3c9b2831cf4e8c9a6dc407bcb2890a",
+    "name": "Cities Skylines"
+  },
+  "name": "Cities Skylines",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = mouse:right;square = mouse:middle;triangle = none;l1 = none;r1 = none;l2 = mouse:right;r2 = mouse:left;l3 = none;r3 = none;up = none;down = none;left = none;right = none;options = key:enter;create = none;touchpad_left = none;touchpad_right = none;left_stick = mouse;left_stick_speed = 900;right_stick = none",
+    "program": "Cities.exe"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Cities.exe directly, Mouse layout",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "Epic's program is the Paradox launcher (dowser.exe), which can't start on the PS5. This recipe starts Cities.exe directly with the Mouse layout. On the first start, click Show and then Agree on both pages of the Paradox Legal Disclaimer.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
