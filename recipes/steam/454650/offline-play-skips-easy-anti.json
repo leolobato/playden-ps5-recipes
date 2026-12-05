@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-454650-offline-play-skips-easy-anti",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "454650",
+    "name": "DRAGON BALL XENOVERSE 2"
+  },
+  "name": "DRAGON BALL XENOVERSE 2",
+  "launch_entries": [
+    {
+      "id": "game",
+      "label": "DBXV2.exe",
+      "executable": "bin/DBXV2.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi,opengl,vulkan,easy-anti-cheat",
+  "defaults": {
+    "resolution": "2560x1440",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "bin/DBXV2.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Offline play (skips easy anti-cheat)",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-05",
+    "status": "works",
+    "notes": "Launches bin/DBXV2.exe directly with Steam emulation instead of START.exe to skip Easy Anti-Cheat for offline play. Tested on 0.13.0-beta.3 with runtime kit 0.41 (firmware 13.42); runs well even at 1440p.",
+    "author": "RockNCode",
+    "contributors": []
+  }
+}
