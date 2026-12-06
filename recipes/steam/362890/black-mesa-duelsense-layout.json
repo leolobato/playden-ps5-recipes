@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-steam-362890-black-mesa-duelsense-layout",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "362890",
+    "name": "Black Mesa"
+  },
+  "name": "Black Mesa",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Default",
+      "executable": "bms.exe",
+      "working_directory": "",
+      "arguments": "-steam -disabledxvk"
+    }
+  ],
+  "arguments": "{resolution}",
+  "resolution_arguments": "-w {w} -h {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "source,d3d11,d3d9,dxgi",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = key:space;circle = key:r;square = key:e;triangle = key:q;l1 = key:shift;r1 = key:ctrl;l2 = mouse:right;r2 = mouse:left;l3 = key:alt;r3 = key:i;up = key:f;down = mouse:wheel_down;left = mouse:wheel_up;right = key:z;options = key:escape;create = pad:back;touchpad_left = key:enter;touchpad_right = key:space;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse;right_stick_speed = 1500",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "bms.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Black Mesa Duelsense layout (Virtual Keyboard)",
+    "tested_kit": "0.36",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-06",
+    "status": "works",
+    "notes": "it's a pain but if you don't have a usb keyboard it will perfectly run every button you need for the game (including flashlight, zoom, crouch etc)",
+    "author": "",
+    "contributors": []
+  }
+}
