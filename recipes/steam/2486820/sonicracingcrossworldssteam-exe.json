@@ -34,7 +34,7 @@
   "executable": "UNION/Binaries/Win64/SonicRacingCrossWorldsSteam.exe",
   "community": {
     "format_version": 1,
-    "title": "Direct3D 12 (vkd3d-proton) through the launcher, Steam features Online",
+    "title": "Direct3D 12 via vkd3d-proton, launcher, Steam online",
     "tested_kit": "0.41",
     "tested_firmware": "12.40",
     "tested_date": "2026-12-04",
