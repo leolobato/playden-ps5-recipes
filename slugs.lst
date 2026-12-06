@@ -27,6 +27,7 @@ steam/20920 program-witcher2-exe
 steam/21690 steam-features-online
 steam/22370 baseline
 steam/24240 mouse
+steam/24780 mouse
 steam/31280 mouse
 steam/32370 keyboard-and-mouse-mapping
 steam/34270 classic-keyboard
@@ -53,6 +54,7 @@ steam/215530 through-its-launcher
 steam/219890 mouse-preset
 steam/219950 mouse-preset
 steam/220700 controller-layout-custom
+steam/221260 mouse
 steam/223470 steam-features-game-s-own-files
 steam/223510 miasmata-ps5
 steam/227300 steam-features-online
@@ -69,6 +71,7 @@ steam/240720 controller-keyboard-and-mouse
 steam/242760 launcher
 steam/242760 the-forest
 steam/244430 mouse
+steam/249050 mouse
 steam/250320 mouse
 steam/250900 repentance-plus
 steam/251570 7-days-exe
@@ -77,6 +80,7 @@ steam/260730 4-cpu-cores-32-bit-translator-mo
 steam/261640 playstation-controller
 steam/274520 120hz-left-stick-pointer
 steam/278360 game-program
+steam/285310 controller-keyboard-and-mouse
 steam/289070 dx11-mouse
 steam/292030 steam-features-online
 steam/292120 start-through-a-launcher-on
@@ -104,6 +108,7 @@ steam/412830 game-program
 steam/413150 for-u-guys-have-fun
 steam/427520 mouse
 steam/437920 direct3d-9
+steam/454650 offline-play-skips-easy-anti
 steam/460810 steam-features-online
 steam/473770 steam-features-online-playstatio
 steam/474960 steam-settings-change-to-local
@@ -231,6 +236,7 @@ steam/4841090 own-steam-files
 steam/5186670 gamepad-preset
 steam/5267440 works-online
 steam/5472090 playstation-controller
+epic/025bf6c6f8f54e9ba1853e2a81dfd896 bos-opengl-mouse
 epic/b1b4e0b67a044575820cb5e63028dcae english-launcher
 epic/ee3c9b2831cf4e8c9a6dc407bcb2890a cities-exe-mouse
 gog/1207658747 pop-sot-gog-version
@@ -250,6 +256,7 @@ imported/diddy-kong-racing diddy-kong-racing-recompiled
 imported/door-kickers-action-squad pizle
 imported/eldewrito-0-7-1 baseline
 imported/furmark-2 gl-demo-1080p
+imported/god-hand-rearmed recomp-works
 imported/gtaiv gta-4
 imported/hollow-knight-silksong controller-preset-gamepad
 imported/marvels-avengers controller-preset-gamepad
