@@ -1,0 +1,49 @@
+{
+  "recipe_id": "community-steam-1962700-subnautica-2-read-notes",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1962700",
+    "name": "Subnautica 2"
+  },
+  "name": "Subnautica 2",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "Subnautica2/Binaries/Win64/Subnautica2-Win64-Shipping.exe",
+      "working_directory": "Subnautica2/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "controller": "keyboard",
+    "d3d12": "vkd3d-proton",
+    "steam_features": "online",
+    "touchpad_hold": "mouse",
+    "touchpad_hold_controller": "xinput",
+    "touchpad_hold_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = pad:start;create = pad:back;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "window_view": "desktop"
+  },
+  "locked": [],
+  "executable": "Subnautica2/Binaries/Win64/Subnautica2-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Subnautica 2 - Read Notes",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-06",
+    "status": "works",
+    "notes": "Load with kbm preset to games loading screen, then click x a few times. After game loads, can hold touchpad to switch to Controller preset",
+    "author": "isaacm080",
+    "contributors": []
+  }
+}
