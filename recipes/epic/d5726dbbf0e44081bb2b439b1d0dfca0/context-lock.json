@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-epic-d5726dbbf0e44081bb2b439b1d0dfca0-context-lock",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "d5726dbbf0e44081bb2b439b1d0dfca0",
+    "name": "The Outer Worlds: Spacer's Choice Edition"
+  },
+  "name": "The Outer Worlds: Spacer's Choice Edition",
+  "defaults": {
+    "environment": "DXVK_CONFIG=d3d11.enableContextLock=True",
+    "epic_sign_in": "on"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "DXVK context lock",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-06",
+    "status": "works",
+    "notes": "Without the context lock the game closes a moment after the main menu appears: several of its threads use the Direct3D 11 context at once. This recipe turns on DXVK's lock for it. If you already set Game settings › Environment variables, your row stays: add ;DXVK_CONFIG=d3d11.enableContextLock=True to it.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
