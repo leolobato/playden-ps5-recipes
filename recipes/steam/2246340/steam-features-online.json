@@ -34,7 +34,7 @@
   "executable": "MonsterHunterWilds.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Steam features Online, DRM system calls on",
     "tested_kit": "0.42",
     "tested_firmware": "13.20",
     "tested_date": "2026-12-07",
