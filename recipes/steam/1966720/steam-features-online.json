@@ -33,7 +33,7 @@
   "executable": "Lethal Company.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Online play",
     "tested_kit": "0.36",
     "tested_firmware": "13.20",
     "tested_date": "2026-12-06",
