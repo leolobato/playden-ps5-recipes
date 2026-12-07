@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-imported-xonotic-xonotic-on-ps5",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "xonotic",
+    "name": "Xonotic"
+  },
+  "name": "Xonotic",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "xonotic.exe",
+      "executable": "xonotic.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "idtech3,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = key:space;circle = pad:b;square = pad:x;triangle = pad:y;l1 = mouse:wheel_down;r1 = mouse:wheel_up;l2 = mouse:right;r2 = mouse:left;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = key:escape;create = pad:back;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "environment": "MESA_EXTENSION_MAX_YEAR=2001",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "xonotic.exe",
+  "community": {
+    "format_version": 1,
+    "title": "OpenGL, custom controller layout",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-06",
+    "status": "playable",
+    "notes": "",
+    "author": "Thefurrygamer95",
+    "contributors": []
+  }
+}
