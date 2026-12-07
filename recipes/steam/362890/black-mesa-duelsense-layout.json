@@ -39,7 +39,7 @@
     "tested_firmware": "13.42",
     "tested_date": "2026-12-06",
     "status": "works",
-    "notes": "it's a pain but if you don't have a usb keyboard it will perfectly run every button you need for the game (including flashlight, zoom, crouch etc)",
+    "notes": "Maps every key the game needs (flashlight, zoom, crouch and more) to the DualSense, so no USB keyboard is needed. Hold the touchpad for the mouse.",
     "author": "",
     "contributors": []
   }
