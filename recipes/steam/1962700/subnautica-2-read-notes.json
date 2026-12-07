@@ -37,7 +37,7 @@
   "executable": "Subnautica2/Binaries/Win64/Subnautica2-Win64-Shipping.exe",
   "community": {
     "format_version": 1,
-    "title": "Subnautica 2 - Read Notes",
+    "title": "Keyboard and mouse at start, then controller",
     "tested_kit": "0.42",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-06",
