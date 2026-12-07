@@ -42,7 +42,7 @@
     "tested_firmware": "13.60",
     "tested_date": "2026-12-06",
     "status": "works",
-    "notes": "Load with kbm preset to games loading screen, then click x a few times. After game loads, can hold touchpad to switch to Controller preset",
+    "notes": "Starts with the keyboard-and-mouse mapping: on the loading screen, press Cross a few times until the game loads. Then hold the touchpad to switch to the controller.",
     "author": "isaacm080",
     "contributors": []
   }
