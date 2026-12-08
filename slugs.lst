@@ -8,6 +8,7 @@ steam/440 steam-features-online
 steam/500 menu-pointer
 steam/550 default-config
 steam/550 enable-menu-control
+steam/550 touchpad-chat
 steam/2360 keyboard-layout-two-sticks
 steam/2390 keyboard-layout-two-sticks
 steam/2610 playstation-controller
@@ -93,6 +94,7 @@ steam/339800 mouse
 steam/346900 mouse-preset
 steam/352520 mouse
 steam/353090 online-new-ci5
+steam/362890 black-mesa-duelsense-layout
 steam/363130 toukidenkiwami-en-exe
 steam/376210 steam-features-online
 steam/377160 fallout4-exe-3840-2160-frame
@@ -187,10 +189,13 @@ steam/1782460 3840-2160
 steam/1813430 to-launch-game-properly
 steam/1817230 drm-system-calls
 steam/1875580 vkd3d
+steam/1962700 subnautica-2-read-notes
+steam/1966720 steam-features-online
 steam/2103140 steam-features-online
 steam/2111190 vkd3d
 steam/2142790 opengl
 steam/2215430 no-launcher-1080p
+steam/2246340 steam-features-online
 steam/2333000 silver-pines
 steam/2400430 steam-features-online-reported-a
 steam/2424420 controller-playstation
@@ -220,6 +225,7 @@ steam/3639070 playstation-controller-no-cache
 steam/3739580 keyboard-and-mouse-mapping
 steam/3743790 game-program
 steam/3744100 keyboard-and-mouse-mapping
+steam/3788110 steam-features-online
 steam/3794610 playstation-controller
 steam/3850550 steam-features-online-mouse-pres
 steam/4244510 controller-playstation
@@ -238,6 +244,7 @@ steam/5267440 works-online
 steam/5472090 playstation-controller
 epic/025bf6c6f8f54e9ba1853e2a81dfd896 bos-opengl-mouse
 epic/b1b4e0b67a044575820cb5e63028dcae english-launcher
+epic/d5726dbbf0e44081bb2b439b1d0dfca0 context-lock
 epic/ee3c9b2831cf4e8c9a6dc407bcb2890a cities-exe-mouse
 gog/1207658747 pop-sot-gog-version
 gog/1325415523 opengl
@@ -263,6 +270,7 @@ imported/marvels-avengers controller-preset-gamepad
 imported/max-payne-3 3840-2160
 imported/medal-of-honor-2010 3840-2160-120-hz-on
 imported/metal-gear-rising chronbox
+imported/midnight-club-3-dub-edition frame-generation-2
 imported/moonlighter-2-the-endless-vault 120-hz-on
 imported/moonlighter-2-the-endless-vault ps
 imported/naruto-ultimate-ninja-storm nsuns1-exe
@@ -281,3 +289,4 @@ imported/sephiria 2560-1440-120-hz-on
 imported/the-complex-expedition thecomplexexpedition-win64
 imported/the-king-of-fighters-xv-2022 kofxv-win64-shipping-exe-120-hz
 imported/unigine-heaven direct3d9
+imported/xonotic xonotic-on-ps5
