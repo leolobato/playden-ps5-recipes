@@ -1,0 +1,27 @@
+{
+  "recipe_id": "community-steam-550-touchpad-chat",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "550",
+    "name": "Left 4 Dead 2"
+  },
+  "name": "Left 4 Dead 2",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = key:escape;create = pad:back;touchpad_left = key:y;touchpad_right = key:u;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Chat with the PS5 keyboard",
+    "tested_kit": "0.43",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-08",
+    "status": "works",
+    "notes": "Click the left half of the touchpad to open chat (the right half opens team chat), then click the touchpad with two fingers, type and accept. Options sends Esc, which closes chat and opens the game's menu. Hold the touchpad for a mouse pointer, for example to turn on the gamepad in the game's options.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
