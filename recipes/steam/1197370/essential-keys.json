@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-steam-1197370-essential-keys",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1197370",
+    "name": "Suite 776"
+  },
+  "name": "Suite 776",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Suite 776 Launcher.exe",
+      "executable": "Suite 776 Launcher.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = key:space;circle = key:e;square = key:enter;triangle = key:i;l1 = mouse:middle;r1 = key:7;l2 = mouse:right;r2 = mouse:left;l3 = key:6;r3 = key:3;up = key:1;down = key:9;left = key:2;right = key:0;options = key:escape;create = pad:back;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse;right_stick_speed = 1500",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "Suite 776 Launcher.exe",
+  "community": {
+    "format_version": 1,
+    "title": "essential keys",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-08",
+    "status": "works",
+    "notes": "Basic controls plus number keys on d-pad, L3/R3, and R1. I included the numbers that were most essential, but you may end up needing numbers that the controller didn't have enough buttons to map(due to randomly generated door codes). if this happens either reset the game or remap what you have. It may end up being better to just us a USB keyboard but if you only have the duelsense, this is the best option.",
+    "author": "eggmuncher",
+    "contributors": []
+  }
+}
