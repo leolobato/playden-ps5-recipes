@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-426000-controller-keyboard-and-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "426000",
+    "name": "HunieCam Studio"
+  },
+  "name": "HunieCam Studio",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "HunieCamStudio.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-legacy5,d3d11,d3d12,d3d9,dxgi,opengl",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "HunieCamStudio.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller Keyboard and mouse mapping",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-08",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
