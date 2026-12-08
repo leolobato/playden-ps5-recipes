@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-imported-midnight-club-3-dub-edition-frame-generation-2",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "midnight-club-3-dub-edition",
+    "name": "Midnight Club 3 DUB edition"
+  },
+  "name": "Midnight Club 3 DUB edition",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "Midnight Club 3 DUB edition 1.2.10.exe",
+      "executable": "Midnight Club 3 DUB edition 1.2.10.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d12,dxgi,vulkan",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "framegen": "2",
+    "pixel_shader_waves": "wave64",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Midnight Club 3 DUB edition 1.2.10.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Frame generation 2×",
+    "tested_kit": "0.43",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-08",
+    "status": "works",
+    "notes": "",
+    "author": "lucasglopes",
+    "contributors": []
+  }
+}
