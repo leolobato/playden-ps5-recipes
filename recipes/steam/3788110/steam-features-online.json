@@ -31,7 +31,7 @@
   "executable": "DungeonBox.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Online play",
     "tested_kit": "0.42",
     "tested_firmware": "13.42",
     "tested_date": "2026-12-07",
