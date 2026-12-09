@@ -33,7 +33,7 @@
   "executable": "HunieCamStudio.exe",
   "community": {
     "format_version": 1,
-    "title": "Controller Keyboard and mouse mapping",
+    "title": "Keyboard and mouse mapping",
     "tested_kit": "0.42",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-08",
