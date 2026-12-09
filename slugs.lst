@@ -108,6 +108,7 @@ steam/405640 mouse-preset
 steam/409160 controller-layout-custom
 steam/412830 game-program
 steam/413150 for-u-guys-have-fun
+steam/426000 controller-keyboard-and-mouse
 steam/427520 mouse
 steam/437920 direct3d-9
 steam/454650 offline-play-skips-easy-anti
@@ -115,6 +116,7 @@ steam/460810 steam-features-online
 steam/473770 steam-features-online-playstatio
 steam/474960 steam-settings-change-to-local
 steam/489830 game-program
+steam/489830 the-elder-scrolls-v-skyrim
 steam/526870 satisfactory
 steam/544580 game-program
 steam/548430 direct3d-12-on-vkd3d-proton
@@ -203,6 +205,7 @@ steam/2424420 controller-playstation
 steam/2475490 steam-features-online
 steam/2486820 sonicracingcrossworldssteam-exe
 steam/2499990 steam-features-online
+steam/2527500 controller-keyboard-and-mouse
 steam/2567870 touchpad-hold-switch-to-mouse
 steam/2615540 program-arguments-dx11
 steam/2634950 d3d12-wine
@@ -283,6 +286,7 @@ imported/pokemon-reborn reborn
 imported/prime95 offline
 imported/quarantine-zone-the-last-check-v2-1-6-2804 ps5-controller-linked-recipe
 imported/resident-evil-3-remake 2560-1440-120-hz-on
+imported/rimworld rimworld
 imported/rush-the-rock projectr
 imported/ryse-son-of-rome 3840-2160-frame-generation-2
 imported/schedule-i recipe
