@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-imported-rimworld-rimworld",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "rimworld",
+    "name": "RimWorld"
+  },
+  "name": "RimWorld",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "RimWorld.exe",
+      "executable": "RimWorld.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "auto",
+  "detected": "vulkan",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "RimWorld.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Default settings",
+    "tested_kit": "0.41",
+    "tested_firmware": "13.00",
+    "tested_date": "2026-12-08",
+    "status": "works",
+    "notes": "",
+    "author": "Maue605",
+    "contributors": []
+  }
+}
