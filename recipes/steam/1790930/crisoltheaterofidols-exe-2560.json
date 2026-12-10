@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-1790930-crisoltheaterofidols-exe-2560",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1790930",
+    "name": "Crisol: Theater of Idols"
+  },
+  "name": "Crisol: Theater of Idols",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "CrisolTheaterOfIdols.exe",
+      "executable": "CrisolTheaterOfIdols.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "refresh": "120",
+    "resolution": "2560x1440",
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "CrisolTheaterOfIdols.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Through the launcher, 1440p",
+    "tested_kit": "0.43",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-09",
+    "status": "works",
+    "notes": "",
+    "author": "FozzAnderr",
+    "contributors": []
+  }
+}
