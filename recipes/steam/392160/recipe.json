@@ -32,6 +32,7 @@
   "executable": "X4.exe",
   "community": {
     "format_version": 1,
+    "title": "Default settings",
     "tested_kit": "0.44",
     "tested_firmware": "13.40",
     "tested_date": "2026-12-11",
