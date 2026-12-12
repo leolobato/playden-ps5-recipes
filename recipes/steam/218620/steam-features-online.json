@@ -33,7 +33,7 @@
   "executable": "PAYDAY2.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Online play",
     "tested_kit": "0.44",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-12",
