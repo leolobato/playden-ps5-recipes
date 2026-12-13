@@ -33,7 +33,7 @@
   "executable": "openrac-rac1-ntsc.exe",
   "community": {
     "format_version": 1,
-    "title": "OPENRAC RaC1",
+    "title": "OpenRaC with the Vulkan renderer",
     "tested_kit": "0.44",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-13",
