@@ -52,6 +52,7 @@ steam/212680 mouse
 steam/212910 steam-features-online
 steam/213610 program-sonic2app-exe
 steam/215530 through-its-launcher
+steam/218620 steam-features-online
 steam/219890 mouse-preset
 steam/219950 mouse-preset
 steam/220700 controller-layout-custom
@@ -196,6 +197,7 @@ steam/1790930 crisoltheaterofidols-exe-2560
 steam/1813430 to-launch-game-properly
 steam/1817230 drm-system-calls
 steam/1875580 vkd3d
+steam/1962700 just-controller-p
 steam/1962700 subnautica-2-read-notes
 steam/1966720 steam-features-online
 steam/2103140 steam-features-online
@@ -288,7 +290,9 @@ imported/party-panic controller-preset-gamepad
 imported/pgr2 saca
 imported/pokemon-reborn reborn
 imported/prime95 offline
+imported/pukey-goddess-shot-trick start-through-a-launcher-on-2560
 imported/quarantine-zone-the-last-check-v2-1-6-2804 ps5-controller-linked-recipe
+imported/rac1 openrac-rac1
 imported/resident-evil-3-remake 2560-1440-120-hz-on
 imported/rimworld rimworld
 imported/rush-the-rock projectr
