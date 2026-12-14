@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-imported-stage-tour-stage-tour",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "stage-tour",
+    "name": "Stage Tour"
+  },
+  "name": "Stage Tour",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "StageTour.exe",
+      "executable": "StageTour.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "keyboard",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "StageTour.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Stage Tour",
+    "tested_kit": "0.45",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-14",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
