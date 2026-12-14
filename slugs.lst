@@ -29,6 +29,7 @@ steam/21690 steam-features-online
 steam/22370 baseline
 steam/24240 mouse
 steam/24780 mouse
+steam/26800 window-view-entire-desktop
 steam/31280 mouse
 steam/32370 keyboard-and-mouse-mapping
 steam/34270 classic-keyboard
@@ -299,6 +300,7 @@ imported/rush-the-rock projectr
 imported/ryse-son-of-rome 3840-2160-frame-generation-2
 imported/schedule-i recipe
 imported/sephiria 2560-1440-120-hz-on
+imported/stage-tour stage-tour
 imported/the-complex-expedition thecomplexexpedition-win64
 imported/the-king-of-fighters-xv-2022 kofxv-win64-shipping-exe-120-hz
 imported/unigine-heaven direct3d9
