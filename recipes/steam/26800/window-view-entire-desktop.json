@@ -32,7 +32,7 @@
   "executable": "braid.exe",
   "community": {
     "format_version": 1,
-    "title": "Window view Entire desktop",
+    "title": "Entire desktop window view",
     "tested_kit": "0.42",
     "tested_firmware": "11.00",
     "tested_date": "2026-12-13",
