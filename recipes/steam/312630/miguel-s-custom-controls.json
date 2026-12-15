@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-312630-miguel-s-custom-controls",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "312630",
+    "name": "OTTTD"
+  },
+  "name": "OTTTD",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Play",
+      "executable": "OTTTD-win.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d9 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-legacy,d3d11,d3d9,dxgi,opengl",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = mouse:right;square = none;triangle = none;l1 = none;r1 = none;l2 = mouse:wheel_down;r2 = mouse:wheel_up;l3 = none;r3 = none;up = key:w;down = key:s;left = key:a;right = key:d;options = key:escape;create = none;touchpad_left = none;touchpad_right = none;left_stick = mouse;right_stick = keys;right_stick_keys = w,s,a,d",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "OTTTD-win.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Mouse on the left stick, WASD on the right stick",
+    "tested_kit": "0.44",
+    "tested_firmware": "13.20",
+    "tested_date": "2026-12-14",
+    "status": "works",
+    "notes": "",
+    "author": "Miguel",
+    "contributors": []
+  }
+}
