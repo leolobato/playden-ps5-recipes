@@ -33,7 +33,7 @@
   "executable": "OTTTD-win.exe",
   "community": {
     "format_version": 1,
-    "title": "Miguel's custom controls",
+    "title": "Mouse on the left stick, WASD on the right stick",
     "tested_kit": "0.44",
     "tested_firmware": "13.20",
     "tested_date": "2026-12-14",
