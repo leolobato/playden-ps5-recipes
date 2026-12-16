@@ -9,9 +9,9 @@
   "name": "Deponia",
   "launch_entries": [
     {
-      "id": "launch-1",
-      "label": "Launch ",
-      "executable": "deponia.exe",
+      "id": "program",
+      "label": "visconfig.exe",
+      "executable": "configtool/visconfig.exe",
       "working_directory": "",
       "arguments": ""
     }
@@ -26,13 +26,14 @@
   "detected": "d3d11,d3d9,opengl,steam-stub",
   "defaults": {
     "controller": "keyboard",
-    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "controller_layout": "cross = mouse:left;circle = key:escape;square = mouse:right;triangle = key:space;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = mouse;right_stick = mouse",
+    "microphone": "off",
     "refresh": "120",
     "steam_features": "emulate",
     "touchpad_hold": "mouse"
   },
   "locked": [],
-  "executable": "deponia.exe",
+  "executable": "configtool/visconfig.exe",
   "community": {
     "format_version": 1,
     "title": "Deponia",
