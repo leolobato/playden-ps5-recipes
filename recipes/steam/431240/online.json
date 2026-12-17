@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-steam-431240-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "431240",
+    "name": "Golf With Your Friends"
+  },
+  "name": "Golf With Your Friends",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Golf With Your Friends.exe",
+      "executable": "Golf With Your Friends.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Golf With Your Friends.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Online",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-17",
+    "status": "works",
+    "notes": "",
+    "author": "Jzone96",
+    "contributors": []
+  }
+}
