@@ -32,7 +32,7 @@
   "executable": "Class_Of_09-1.2/Class_Of_09.exe",
   "community": {
     "format_version": 1,
-    "title": "Class of '09 main menu buggy & unresponsive.",
+    "title": "64-bit build on OpenGL (menu buttons unreliable)",
     "tested_kit": "0.45",
     "tested_firmware": "10.01",
     "tested_date": "2026-12-19",
