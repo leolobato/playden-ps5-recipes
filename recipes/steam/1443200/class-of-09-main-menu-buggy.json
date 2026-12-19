@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-1443200-class-of-09-main-menu-buggy",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1443200",
+    "name": "Class of '09"
+  },
+  "name": "Class of '09",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "64bit",
+      "executable": "Class_Of_09-1.2/Class_Of_09.exe",
+      "working_directory": "",
+      "arguments": "",
+      "in_install_root": true
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "renpy",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Class_Of_09-1.2/Class_Of_09.exe",
+  "community": {
+    "format_version": 1,
+    "title": "64-bit build on OpenGL (menu buttons unreliable)",
+    "tested_kit": "0.45",
+    "tested_firmware": "10.01",
+    "tested_date": "2026-12-19",
+    "status": "playable",
+    "notes": "The main menu buttons work when they want to, unreliable. But if you can get past that the rest of the game works/plays fine. All endings obtainable. Mashing buttons on your controller in the main menu eventually gets it to work but it's annoying and janky.",
+    "author": "aej3rd",
+    "contributors": []
+  }
+}
