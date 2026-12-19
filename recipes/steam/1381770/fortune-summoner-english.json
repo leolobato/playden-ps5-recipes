@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-1381770-fortune-summoner-english",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1381770",
+    "name": "Fortune Summoners"
+  },
+  "name": "Fortune Summoners",
+  "launch_entries": [
+    {
+      "id": "launch-2",
+      "label": "English Version",
+      "executable": "sotes_en.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "auto",
+  "detected": "ddraw,steam-stub",
+  "defaults": {
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "sotes_en.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Fortune Summoner English Launcher",
+    "tested_kit": "0.42",
+    "tested_firmware": "13.20",
+    "tested_date": "2026-12-19",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
