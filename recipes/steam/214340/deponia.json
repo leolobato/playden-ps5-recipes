@@ -36,7 +36,7 @@
   "executable": "configtool/visconfig.exe",
   "community": {
     "format_version": 1,
-    "title": "Deponia",
+    "title": "Keyboard and mouse, from the config tool",
     "tested_kit": "0.42",
     "tested_firmware": "11.40",
     "tested_date": "2026-12-16",
