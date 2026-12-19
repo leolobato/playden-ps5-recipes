@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-10090-works",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "10090",
+    "name": "Call of Duty: World at War"
+  },
+  "name": "Call of Duty: World at War",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "CoDWaW.exe",
+      "executable": "CoDWaW.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d9,ddraw,steam-stub",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "refresh": "120",
+    "resolution": "3840x2160",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "CoDWaW.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Keyboard and mouse at 4K (DXVK)",
+    "tested_kit": "0.46",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-18",
+    "status": "works",
+    "notes": "Hold the touchpad to switch to the mouse for the main menu.",
+    "author": "Cody",
+    "contributors": []
+  }
+}
