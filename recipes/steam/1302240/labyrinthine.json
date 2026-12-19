@@ -25,7 +25,8 @@
   "graphics": "dxvk",
   "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
   "defaults": {
-    "steam_features": "emulate"
+    "refresh": "120",
+    "steam_features": "online"
   },
   "locked": [],
   "executable": "Labyrinthine.exe",
