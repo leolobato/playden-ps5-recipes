@@ -1,0 +1,25 @@
+{
+  "recipe_id": "community-steam-41000-steam-emulator-game-s-library",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "41000",
+    "name": "Serious Sam HD: The First Encounter"
+  },
+  "name": "Serious Sam HD: The First Encounter",
+  "defaults": {
+    "steam_features": "steamclient"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Steam emulator, game's library",
+    "tested_kit": "0.46",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-19",
+    "status": "works",
+    "notes": "The game checks the signature of its own steam_api.dll and closes after its menu loads (\"Signature verification of executable failed.\") when Playden's Steam emulator replaces it. This keeps Valve's library and lets the emulator answer it.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
