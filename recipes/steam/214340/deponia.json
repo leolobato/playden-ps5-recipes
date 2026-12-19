@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-214340-deponia",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "214340",
+    "name": "Deponia"
+  },
+  "name": "Deponia",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "visconfig.exe",
+      "executable": "configtool/visconfig.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,opengl,steam-stub",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = key:escape;square = mouse:right;triangle = key:space;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = mouse;right_stick = mouse",
+    "microphone": "off",
+    "refresh": "120",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "configtool/visconfig.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Keyboard and mouse, from the config tool",
+    "tested_kit": "0.42",
+    "tested_firmware": "11.40",
+    "tested_date": "2026-12-16",
+    "status": "works",
+    "notes": "Keyboard and Mouse game",
+    "author": "",
+    "contributors": []
+  }
+}
