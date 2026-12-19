@@ -41,7 +41,7 @@
     "tested_firmware": "13.60",
     "tested_date": "2026-12-18",
     "status": "works",
-    "notes": "Switch to mouse mode 4 main menu",
+    "notes": "Hold the touchpad to switch to the mouse for the main menu.",
     "author": "Cody",
     "contributors": []
   }
