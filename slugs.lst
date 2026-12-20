@@ -19,6 +19,7 @@ steam/7510 skip-launcher
 steam/7940 start-through-a-launcher-on-3840
 steam/9050 wasd-mouse-layout
 steam/10090 mouse
+steam/10090 works
 steam/10180 mouse
 steam/10680 touchpad-hold-mouse
 steam/12210 gtaiv-patch-only
@@ -53,6 +54,7 @@ steam/208200 gamepad
 steam/212680 mouse
 steam/212910 steam-features-online
 steam/213610 program-sonic2app-exe
+steam/214340 deponia
 steam/215530 through-its-launcher
 steam/218620 steam-features-online
 steam/219890 mouse-preset
@@ -116,6 +118,7 @@ steam/412830 game-program
 steam/413150 for-u-guys-have-fun
 steam/426000 controller-keyboard-and-mouse
 steam/427520 mouse
+steam/431240 online
 steam/437920 direct3d-9
 steam/454650 offline-play-skips-easy-anti
 steam/460810 steam-features-online
@@ -180,8 +183,10 @@ steam/1363080 start-through-a-launcher-on
 steam/1371980 recipe
 steam/1374860 steam-features-online
 steam/1375400 vkd3d
+steam/1381770 fortune-summoner-english
 steam/1401590 library-override-gfnruntimesdk
 steam/1422450 steam-features-online-2
+steam/1443200 class-of-09-main-menu-buggy
 steam/1546860 mouse
 steam/1592280 opengl
 steam/1623730 d3d12-wine
@@ -238,6 +243,7 @@ steam/3639070 playstation-controller-no-cache
 steam/3739580 keyboard-and-mouse-mapping
 steam/3743790 game-program
 steam/3744100 keyboard-and-mouse-mapping
+steam/3768760 window-view-entire-desktop
 steam/3788110 steam-features-online
 steam/3794610 playstation-controller
 steam/3850550 steam-features-online-mouse-pres
