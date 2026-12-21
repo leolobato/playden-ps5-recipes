@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-883710-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "883710",
+    "name": "Resident Evil 2"
+  },
+  "name": "Resident Evil 2",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "re2.exe",
+      "executable": "re2.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d12,dxgi,steam-stub",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "re2.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.46",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-20",
+    "status": "works",
+    "notes": "",
+    "author": "yusus",
+    "contributors": []
+  }
+}
