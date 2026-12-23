@@ -31,7 +31,7 @@
   "executable": "JumpKing.exe",
   "community": {
     "format_version": 1,
-    "title": "DXVK",
+    "title": "Graphics DXVK",
     "tested_kit": "0.46",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-20",
