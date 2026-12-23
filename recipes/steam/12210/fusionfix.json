@@ -38,7 +38,7 @@
     "tested_firmware": "13.40",
     "tested_date": "2026-12-21",
     "status": "works",
-    "notes": "",
+    "notes": "Install the FusionFix mod in the game folder first: this recipe only holds the settings.",
     "author": "",
     "contributors": []
   }
