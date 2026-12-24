@@ -25,6 +25,8 @@
   "graphics": "dxvk",
   "detected": "d3d11,d3d9,dxgi",
   "defaults": {
+    "refresh": "120",
+    "resolution": "2560x1440",
     "steam_features": "emulate"
   },
   "locked": [],
