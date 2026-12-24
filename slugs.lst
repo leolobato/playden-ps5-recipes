@@ -22,6 +22,7 @@ steam/10090 mouse
 steam/10090 works
 steam/10180 mouse
 steam/10680 touchpad-hold-mouse
+steam/12210 fusionfix
 steam/12210 gtaiv-patch-only
 steam/15100 assassinscreed-dx10-exe
 steam/18040 touchpad-hold-mouse
@@ -126,6 +127,7 @@ steam/473770 steam-features-online-playstatio
 steam/474960 steam-settings-change-to-local
 steam/489830 game-program
 steam/489830 the-elder-scrolls-v-skyrim
+steam/490110 3840-2160-frame-generation-2
 steam/526870 satisfactory
 steam/544580 game-program
 steam/548430 direct3d-12-on-vkd3d-proton
@@ -158,6 +160,7 @@ steam/1002300 funger
 steam/1010750 steam-features-online
 steam/1015500 gamepad-preset
 steam/1026680 launcher
+steam/1061090 dxvk
 steam/1072150 opengl
 steam/1085510 steam-features-online
 steam/1086940 bg3-dx11-exe
