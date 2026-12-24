@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-213610-sonic2app-exe-opengl",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "213610",
+    "name": "Sonic Adventure™ 2"
+  },
+  "name": "Sonic Adventure™ 2 ",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "sonic2app.exe",
+      "executable": "sonic2app.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "d3d9",
+  "defaults": {
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse",
+    "windows_version": "win7"
+  },
+  "locked": [],
+  "executable": "sonic2app.exe",
+  "community": {
+    "format_version": 1,
+    "title": "sonic2app.exe, OpenGL",
+    "tested_kit": "0.49",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-24",
+    "status": "works",
+    "notes": "",
+    "author": "Coltan007",
+    "contributors": []
+  }
+}
