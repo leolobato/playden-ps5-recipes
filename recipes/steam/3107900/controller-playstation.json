@@ -25,11 +25,9 @@
   "graphics": "dxvk",
   "detected": "unreal5,dx12",
   "defaults": {
-    "controller": "playstation",
-    "controller_preset": "mouse",
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:i;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
     "d3d12": "vkd3d-proton",
-    "pointer_speed": "900",
-    "pointer_stick": "left_stick",
     "steam_features": "emulate"
   },
   "locked": [],
