@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-3107900-controller-playstation",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "3107900",
+    "name": "LiminalCore"
+  },
+  "name": "LiminalCore",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Liminalcore-Win64-Shipping.exe",
+      "executable": "Liminalcore/Binaries/Win64/Liminalcore-Win64-Shipping.exe",
+      "working_directory": "Liminalcore/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "controller": "playstation",
+    "controller_preset": "mouse",
+    "d3d12": "vkd3d-proton",
+    "pointer_speed": "900",
+    "pointer_stick": "left_stick",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Liminalcore/Binaries/Win64/Liminalcore-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller PlayStation controller",
+    "tested_kit": "0.49",
+    "tested_firmware": "9.05",
+    "tested_date": "2026-12-25",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
