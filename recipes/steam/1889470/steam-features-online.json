@@ -1,0 +1,48 @@
+{
+  "recipe_id": "community-steam-1889470-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1889470",
+    "name": "Half-Life Decay: Solo Mission DEMO"
+  },
+  "name": "Half-Life Decay: Solo Mission DEMO",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "hl.exe",
+      "executable": "hl.exe",
+      "working_directory": "",
+      "arguments": "-game decaysolodemo"
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "goldsrc,ddraw,opengl",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:r;triangle = key:e;l1 = key:q;r1 = key:f;l2 = mouse:right;r2 = mouse:left;l3 = key:shift;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:m;touchpad_right = key:b;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "frame_limit": "60",
+    "resolution": "3840x2160",
+    "steam_features": "online",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "hl.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.49",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-25",
+    "status": "works",
+    "notes": "",
+    "author": "Hybrid225",
+    "contributors": []
+  }
+}
