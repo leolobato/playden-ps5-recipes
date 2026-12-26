@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-5644030-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "5644030",
+    "name": "Tontics: Gallery Heist"
+  },
+  "name": "Tontics: Gallery Heist",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Tontics.exe",
+      "executable": "Tontics.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "--rendering-driver opengl3",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "godot,godot-compatibility,d3d11,d3d12,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:ctrl;square = key:e;triangle = key:r;l1 = key:q;r1 = key:f;l2 = key:shift;r2 = mouse:left;l3 = mouse:right;r3 = key:v;up = mouse:wheel_up;down = mouse:wheel_down;left = key:1;right = key:2;options = key:escape;create = key:tab;touchpad_left = key:g;touchpad_right = key:b;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Tontics.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.46",
+    "tested_firmware": "13.20",
+    "tested_date": "2026-12-25",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
