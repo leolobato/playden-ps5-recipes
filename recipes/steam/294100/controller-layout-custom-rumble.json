@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-294100-controller-layout-custom-rumble",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "294100",
+    "name": "RimWorld"
+  },
+  "name": "RimWorld",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "RimWorld.exe",
+      "executable": "RimWorld.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "auto",
+  "detected": "vulkan",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = pad:start;create = none;touchpad_left = pad:back;touchpad_right = pad:back;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "rumble": "0",
+    "steam_features": "emulate",
+    "steam_library_path": "playden"
+  },
+  "locked": [],
+  "executable": "RimWorld.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller layout Custom, Rumble off",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.23",
+    "tested_date": "2026-12-26",
+    "status": "works",
+    "notes": "",
+    "author": "Yawgmoth",
+    "contributors": []
+  }
+}
