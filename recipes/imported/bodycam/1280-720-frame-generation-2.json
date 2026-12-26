@@ -35,7 +35,7 @@
   "executable": "Binaries/Win64/Bodycam-Win64-Shipping.exe",
   "community": {
     "format_version": 1,
-    "title": "1280×720, Frame generation 2×",
+    "title": "Direct3D 12 at 720p, frame generation 2×",
     "tested_kit": "0.49",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-23",
