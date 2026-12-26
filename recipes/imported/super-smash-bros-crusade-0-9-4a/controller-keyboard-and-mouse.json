@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-imported-super-smash-bros-crusade-0-9-4a-controller-keyboard-and-mouse",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "super-smash-bros-crusade-0-9-4a",
+    "name": "Super Smash Bros Crusade 0.9.4a"
+  },
+  "name": "Super Smash Bros Crusade 0.9.4a",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "SSBC.exe",
+      "executable": "SSBC.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d8,ddraw,opengl",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:d;circle = key:a;square = key:s;triangle = key:a;l1 = key:w;r1 = key:w;l2 = key:q;r2 = key:q;l3 = none;r3 = none;up = key:e;down = key:e;left = key:e;right = key:e;options = key:enter;create = none;touchpad_left = none;touchpad_right = none;left_stick = keys;left_stick_keys = up,down,left,right;right_stick = keys;right_stick_keys = t,g,f,h",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "SSBC.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller Keyboard and mouse mapping",
+    "tested_kit": "0.51",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-26",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
