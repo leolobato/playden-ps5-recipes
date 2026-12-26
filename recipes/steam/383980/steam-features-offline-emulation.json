@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-steam-383980-steam-features-offline-emulation",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "383980",
+    "name": "Rivals of Aether"
+  },
+  "name": "Rivals of Aether",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "RivalsofAether.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "gamemaker,d3d11,dxgi,shared-section",
+  "defaults": {
+    "steam_features": "steamclient"
+  },
+  "locked": [],
+  "executable": "RivalsofAether.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Offline emulation…",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-26",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
