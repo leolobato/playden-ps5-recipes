@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-4150720-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "4150720",
+    "name": "Drunken Goddess Reflux"
+  },
+  "name": "Drunken Goddess Reflux",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe",
+      "executable": "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe",
+      "working_directory": "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx11-12",
+  "defaults": {
+    "environment": "PW_MEDIA_NO_D3D11=1",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.49",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-25",
+    "status": "works",
+    "notes": "Must set graphics to dxvk, direct3d 12 to wine and set env var PW_MEDIA_NO_D3D11=1",
+    "author": "",
+    "contributors": []
+  }
+}
