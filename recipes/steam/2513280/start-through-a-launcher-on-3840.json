@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-2513280-start-through-a-launcher-on-3840",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2513280",
+    "name": "SONIC X SHADOW GENERATIONS"
+  },
+  "name": "SONIC X SHADOW GENERATIONS",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "SONIC X SHADOW GENERATIONS",
+      "executable": "SONIC_X_SHADOW_GENERATIONS.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,dxgi",
+  "defaults": {
+    "resolution": "3840x2160",
+    "start_through_launcher": "on",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "SONIC_X_SHADOW_GENERATIONS.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on, 3840×2160",
+    "tested_kit": "0.49",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-26",
+    "status": "works",
+    "notes": "",
+    "author": "💀Cubones💀",
+    "contributors": []
+  }
+}
