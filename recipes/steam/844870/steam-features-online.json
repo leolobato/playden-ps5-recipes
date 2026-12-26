@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-844870-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "844870",
+    "name": "KurtzPel"
+  },
+  "name": "KurtzPel",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "TheChase-Win64-Shipping.exe",
+      "executable": "TheChase/Binaries/Win64/TheChase-Win64-Shipping.exe",
+      "working_directory": "TheChase/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx11",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal",
+  "defaults": {
+    "refresh": "120",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "TheChase/Binaries/Win64/TheChase-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online, 120 Hz",
+    "tested_kit": "0.49",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-23",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
