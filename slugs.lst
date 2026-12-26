@@ -150,6 +150,7 @@ steam/774171 steam-features-online
 steam/782330 vulkan
 steam/803330 through-its-launcher
 steam/829280 ps4-controls-4k-graphics
+steam/844870 steam-features-online
 steam/853770 playstation-controller
 steam/861540 opengl
 steam/868520 steam-features-online
@@ -181,6 +182,7 @@ steam/1174180 touchpad-hold-switch-to-mouse
 steam/1190170 playstation-controller
 steam/1197370 essential-keys
 steam/1205280 mouse-preset
+steam/1229490 3-job-workers
 steam/1280060 playstation-controller
 steam/1302240 labyrinthine
 steam/1337010 playstation-controller
@@ -217,6 +219,7 @@ steam/2103140 steam-features-online
 steam/2111190 vkd3d
 steam/2142790 opengl
 steam/2215430 no-launcher-1080p
+steam/2238900 2560-1440
 steam/2246340 steam-features-online
 steam/2333000 silver-pines
 steam/2400430 steam-features-online-reported-a
@@ -233,6 +236,7 @@ steam/2744010 mouse
 steam/2753970 dxvk
 steam/2796180 menu-pointer
 steam/2806640 talos1
+steam/2881650 steam-features-online
 steam/2909400 dx12
 steam/2950340 years-1-4
 steam/2950340 years-5-7
@@ -280,6 +284,7 @@ gog/2037689757 start-through-a-launcher-on-3840
 imported/7-zip benchmark
 imported/anime-stardust-ultimate-v5 controller-keyboard-and-mouse
 imported/black-mesa 3840-2160-controller-layout
+imported/bodycam 1280-720-frame-generation-2
 imported/bully-scholarship-edition-with-fixes-only 2560-1440-controller-preset
 imported/colin-mcrae-rally-2 start-through-a-launcher-on-3840
 imported/conker-s-bad-fur-day conker-s-bad-fur-day-recomp
