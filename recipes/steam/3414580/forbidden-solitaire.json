@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-3414580-forbidden-solitaire",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "3414580",
+    "name": "Forbidden Solitaire"
+  },
+  "name": "Forbidden Solitaire",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "ForbiddenSolitaire.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "opengl",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_preset": "mouse",
+    "pointer_speed": "900",
+    "pointer_stick": "left_stick",
+    "steam_features": "steamclient"
+  },
+  "locked": [],
+  "executable": "ForbiddenSolitaire.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Forbidden Solitaire",
+    "tested_kit": "0.43",
+    "tested_firmware": "13.40",
+    "tested_date": "2026-12-24",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
