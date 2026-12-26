@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-241560-steam-features-game-s-own-files",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "241560",
+    "name": "The Crew (Worldwide)"
+  },
+  "made_on": "imported",
+  "name": "The Crew (Worldwide)",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "TheCrew.exe",
+      "executable": "TheCrew.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi,opengl",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = pad:x;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = pad:rs;up = pad:dpad_up;down = pad:dpad_down;left = pad:dpad_left;right = pad:dpad_right;options = pad:start;create = none;touchpad_left = pad:back;touchpad_right = pad:back;left_stick = pad:left_stick;right_stick = pad:right_stick",
+    "environment": "DXVK_HUD=version,scale=1.5,fps,frametimes,gpuload",
+    "resolution": "3840x2160"
+  },
+  "locked": [],
+  "executable": "TheCrew.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Game's own files",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.40",
+    "tested_date": "2026-12-26",
+    "status": "works",
+    "notes": "",
+    "author": "johnnysilverhandlover911",
+    "contributors": []
+  }
+}
