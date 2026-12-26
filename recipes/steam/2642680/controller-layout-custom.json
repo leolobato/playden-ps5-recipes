@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-2642680-controller-layout-custom",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2642680",
+    "name": "Half Sword Demo"
+  },
+  "name": "Half Sword Demo",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "HalfSwordUE5-Win64-Shipping.exe",
+      "executable": "HalfSwordUE5/Binaries/Win64/HalfSwordUE5-Win64-Shipping.exe",
+      "working_directory": "HalfSwordUE5/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = pad:a;circle = pad:b;square = key:g;triangle = pad:y;l1 = pad:lb;r1 = pad:rb;l2 = pad:lt;r2 = pad:rt;l3 = pad:ls;r3 = mouse:left;up = key:f;down = key:r;left = key:g;right = key:shift;options = pad:start;create = pad:back;touchpad_left = pad:back;touchpad_right = pad:guide;left_stick = pad:left_stick;right_stick = mouse;right_stick_speed = 4000",
+    "d3d12": "vkd3d-proton",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "HalfSwordUE5/Binaries/Win64/HalfSwordUE5-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Controller layout Custom",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.40",
+    "tested_date": "2026-12-26",
+    "status": "playable",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
