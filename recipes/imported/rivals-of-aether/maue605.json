@@ -1,0 +1,42 @@
+{
+  "recipe_id": "community-imported-rivals-of-aether-maue605",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "rivals-of-aether",
+    "name": "Rivals of Aether"
+  },
+  "name": "Rivals of Aether",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "RivalsofAether.exe",
+      "executable": "Rivals of Aether/RivalsofAether.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "gamemaker,d3d11,dxgi,shared-section",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "Rivals of Aether/RivalsofAether.exe",
+  "community": {
+    "format_version": 1,
+    "tested_kit": "0.47",
+    "tested_firmware": "13.00",
+    "tested_date": "2026-12-24",
+    "status": "works",
+    "notes": "",
+    "author": "Maue605",
+    "contributors": []
+  }
+}
