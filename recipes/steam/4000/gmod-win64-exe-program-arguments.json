@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-steam-4000-gmod-win64-exe-program-arguments",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "4000",
+    "name": "Garry's Mod"
+  },
+  "name": "Garry's Mod",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "gmod_win64.exe",
+      "executable": "gmod_win64.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "{resolution}",
+  "resolution_arguments": "-w {w} -h {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "source",
+  "defaults": {
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "gmod_win64.exe",
+  "community": {
+    "format_version": 1,
+    "title": "gmod_win64.exe, Program arguments empty",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-27",
+    "status": "broken",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
