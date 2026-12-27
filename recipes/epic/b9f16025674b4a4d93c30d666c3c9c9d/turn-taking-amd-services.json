@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-epic-b9f16025674b4a4d93c30d666c3c9c9d-turn-taking-amd-services",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "b9f16025674b4a4d93c30d666c3c9c9d",
+    "name": "DEATHLOOP"
+  },
+  "name": "DEATHLOOP",
+  "defaults": {
+    "amd_gpu_services": "runtime",
+    "thread_scheduling": "on"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Thread turn-taking, runtime kit's AMD GPU Services",
+    "tested_kit": "0.51",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-27",
+    "status": "works",
+    "notes": "Needs a runtime kit newer than 0.51 and kstuff-ng with Syscall User Dispatch. Without Thread turn-taking the game can freeze while it loads. It crashed with its own AMD GPU Services library. The first start after a runtime kit update shows the title picture for about 80 seconds. The game says at each start that AMD APUs aren't supported: press Cross to go on. Plays at 27 to 28 FPS; only the start of the first level was played.",
+    "author": "leolobato",
+    "contributors": []
+  }
+}
