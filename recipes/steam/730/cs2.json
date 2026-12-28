@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-steam-730-cs2",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "730",
+    "name": "Counter-Strike 2"
+  },
+  "name": "Counter-Strike 2",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "cs2.exe",
+      "executable": "game/bin/win64/cs2.exe",
+      "working_directory": "",
+      "arguments": "-steam",
+      "in_install_root": true
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "d3d12_feature_level": "11_1",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "game/bin/win64/cs2.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-27",
+    "status": "works",
+    "notes": "",
+    "author": "Aa Bb",
+    "contributors": []
+  }
+}
