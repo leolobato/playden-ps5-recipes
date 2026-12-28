@@ -31,7 +31,7 @@
   "executable": "NewMoon/Binaries/WinGDK/Mixtape-WinGDK-Shipping.exe",
   "community": {
     "format_version": 1,
-    "title": "Mixtape-WinGDK-Shipping.exe",
+    "title": "Default settings, starts the game's program",
     "tested_kit": "0.51",
     "tested_firmware": "13.20",
     "tested_date": "2026-12-26",
