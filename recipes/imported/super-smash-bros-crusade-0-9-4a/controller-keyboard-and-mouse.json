@@ -33,7 +33,7 @@
   "executable": "SSBC.exe",
   "community": {
     "format_version": 1,
-    "title": "Controller Keyboard and mouse mapping",
+    "title": "Keyboard layout for the controller",
     "tested_kit": "0.51",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-26",
