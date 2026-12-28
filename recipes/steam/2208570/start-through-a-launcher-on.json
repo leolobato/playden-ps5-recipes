@@ -40,7 +40,7 @@
     "tested_firmware": "13.60",
     "tested_date": "2026-12-27",
     "status": "works",
-    "notes": "In game put medium quality, sow the game will not crash",
+    "notes": "In the game's options, set the quality to Medium so it doesn't crash.",
     "author": "COLD_-_GHOST",
     "contributors": []
   }
