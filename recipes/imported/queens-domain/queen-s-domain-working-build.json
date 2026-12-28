@@ -31,7 +31,7 @@
   "executable": "QueensDomain/Binaries/Win64/QueensDomain-Win64-Shipping.exe",
   "community": {
     "format_version": 1,
-    "title": "Queen's domain working build",
+    "title": "Default settings",
     "tested_kit": "0.47",
     "tested_firmware": "13.20",
     "tested_date": "2026-12-28",
