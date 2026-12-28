@@ -35,7 +35,7 @@
   "executable": "Windows/Endacopia.exe",
   "community": {
     "format_version": 1,
-    "title": "Endacopia",
+    "title": "Keyboard and mouse mapping, 60 fps limit",
     "tested_kit": "0.51",
     "tested_firmware": "14.42",
     "tested_date": "2026-12-27",
