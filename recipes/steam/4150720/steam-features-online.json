@@ -32,7 +32,7 @@
   "executable": "PUKEY_GODDESS_SHOT_TRICK/Binaries/Win64/PUKEY_GODDESS_SHOT_TRICK-Win64-Shipping.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Shows the videos (no green screens)",
     "tested_kit": "0.49",
     "tested_firmware": "13.60",
     "tested_date": "2026-12-25",
