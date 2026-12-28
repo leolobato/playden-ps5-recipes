@@ -38,7 +38,7 @@
     "tested_firmware": "14.23",
     "tested_date": "2026-12-28",
     "status": "works",
-    "notes": "If up on leftstick doesnt work,change it in the game main menu setting by default is set to left mouse.ps pad=map,r1=interact,r3=shift,l1=block,r2=right mouse click,l3=crouch/shoulder change.The rest is familiar have fun :)",
+    "notes": "If up on leftstick doesnt work,change it in the game main menu setting by default is set to left mouse.ps pad=map,r1=interact,r3=shift,l1=block,r2=left mouse click,l3=crouch/shoulder change.The rest is familiar have fun :)",
     "author": "Aohk",
     "contributors": []
   }
