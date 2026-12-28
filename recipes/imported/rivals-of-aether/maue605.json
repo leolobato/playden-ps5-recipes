@@ -30,6 +30,7 @@
   "locked": [],
   "executable": "Rivals of Aether/RivalsofAether.exe",
   "community": {
+    "title": "Default settings",
     "format_version": 1,
     "tested_kit": "0.47",
     "tested_firmware": "13.00",
