@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-imported-escape-academy-2-back-2-school-stopmewing-projectflea-exe",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "escape-academy-2-back-2-school-stopmewing",
+    "name": "Escape_Academy_2_Back_2_School=stopmewing"
+  },
+  "name": "Escape_Academy_2_Back_2_School=stopmewing",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "ProjectFLEA.exe",
+      "executable": "ProjectFLEA.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "ProjectFLEA.exe",
+  "community": {
+    "format_version": 1,
+    "title": "ProjectFLEA.exe",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.10",
+    "tested_date": "2026-12-28",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
