@@ -40,7 +40,7 @@
     "tested_firmware": "14.40",
     "tested_date": "2026-12-26",
     "status": "works",
-    "notes": "",
+    "notes": "Shows the DXVK performance overlay: clear DXVK_HUD in Environment variables to hide it.",
     "author": "johnnysilverhandlover911",
     "contributors": []
   }
