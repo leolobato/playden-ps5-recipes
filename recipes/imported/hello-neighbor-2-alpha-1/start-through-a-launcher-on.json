@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-imported-hello-neighbor-2-alpha-1-start-through-a-launcher-on",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "hello-neighbor-2-alpha-1",
+    "name": "Hello Neighbor 2 Alpha 1"
+  },
+  "name": "Hello Neighbor 2 Alpha 1",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "HelloNeighbor2.exe",
+      "executable": "HelloNeighbor2.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx11",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal",
+  "defaults": {
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "HelloNeighbor2.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.00",
+    "tested_date": "2026-12-28",
+    "status": "playable",
+    "notes": "works very good",
+    "author": "",
+    "contributors": []
+  }
+}
