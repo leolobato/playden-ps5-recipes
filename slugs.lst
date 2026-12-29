@@ -13,6 +13,7 @@ steam/730 cs2
 steam/2360 keyboard-layout-two-sticks
 steam/2390 keyboard-layout-two-sticks
 steam/2610 playstation-controller
+steam/3483 compatibility
 steam/3700 mouse
 steam/6060 mouse
 steam/6920 game-program
@@ -51,6 +52,7 @@ steam/105600 game-program
 steam/108600 frame-limit-60
 steam/108800 program-crysis2-exe
 steam/113200 wasd-arrows
+steam/203160 ps5-controler-keyboard-layout
 steam/204030 kbm-preset
 steam/205100 steam-network-offline
 steam/208200 gamepad
@@ -236,6 +238,7 @@ steam/2215430 no-launcher-1080p
 steam/2238900 2560-1440
 steam/2246340 steam-features-online
 steam/2333000 silver-pines
+steam/2379910 pointer-and-camera-layout
 steam/2400430 steam-features-online-reported-a
 steam/2424420 controller-playstation
 steam/2475490 steam-features-online
@@ -250,6 +253,8 @@ steam/2642680 controller-layout-custom
 steam/2642680 playable-hs
 steam/2671230 library-overrides-none-2560-1440
 steam/2684630 endacopia
+steam/2694490 path-of-exile-2
+steam/2694490 steam-features-online
 steam/2708450 steam-features-online
 steam/2708450 steam-features-online-2
 steam/2744010 mouse
@@ -290,12 +295,15 @@ steam/4678800 defaults
 steam/4704690 steam-features-online
 steam/4733990 through-its-launcher-mouse-prese
 steam/4841090 own-steam-files
+steam/5030690 3840-2160-opengl
 steam/5186670 gamepad-preset
 steam/5267440 works-online
 steam/5283790 steam-features-online
 steam/5472090 playstation-controller
 steam/5644030 steam-features-online
 epic/025bf6c6f8f54e9ba1853e2a81dfd896 bos-opengl-mouse
+epic/503273f691e04f4b8020f9fb4125a14b alan-wake-epic-launcher
+epic/ad66ba38abed4035917aab1b1a3a3607 2560-1440
 epic/b1b4e0b67a044575820cb5e63028dcae english-launcher
 epic/b9f16025674b4a4d93c30d666c3c9c9d turn-taking-amd-services
 epic/d5726dbbf0e44081bb2b439b1d0dfca0 context-lock
@@ -320,9 +328,11 @@ imported/dmc-devil-may-cry recipe
 imported/dont-starve steam-features-game-s-own-files
 imported/door-kickers-action-squad pizle
 imported/eldewrito-0-7-1 baseline
+imported/fnv-nvrs falloutnv-exe
 imported/furmark-2 gl-demo-1080p
 imported/god-hand-rearmed recomp-works
 imported/gtaiv gta-4
+imported/hello-neighbor-2-alpha-1 start-through-a-launcher-on
 imported/hollow-knight-silksong controller-preset-gamepad
 imported/marvels-avengers controller-preset-gamepad
 imported/max-payne-3 3840-2160
