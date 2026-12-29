@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-3483-compatibility",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "3483",
+    "name": "Peggle Extreme"
+  },
+  "name": "Peggle Extreme",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "popcapgame1.exe",
+      "executable": "popcapgame1.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d8",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = mouse:right;square = mouse:middle;triangle = none;l1 = none;r1 = none;l2 = mouse:right;r2 = mouse:left;l3 = none;r3 = none;up = none;down = none;left = none;right = none;options = key:enter;create = none;touchpad_left = none;touchpad_right = none;left_stick = mouse;left_stick_speed = 900;right_stick = none",
+    "resolution": "1024x768",
+    "steam_features": "steamclient",
+    "window_view": "desktop"
+  },
+  "locked": [],
+  "executable": "popcapgame1.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Mouse layout, 1024×768 (needs Steam.dll in the game folder)",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.23",
+    "tested_date": "2026-12-29",
+    "status": "playable",
+    "notes": "Needs Steam.dll in the game folder. Copy it from your own Steam folder on a PC, or from Playden.",
+    "author": "",
+    "contributors": []
+  }
+}
