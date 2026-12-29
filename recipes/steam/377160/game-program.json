@@ -24,19 +24,26 @@
   "prefix": "game",
   "graphics": "dxvk",
   "defaults": {
-    "steam_features": "emulate"
+    "button.touchpad": "mouse_left",
+    "cpu_topology": "8",
+    "launcher_controller_preset": "gamepad",
+    "pointer_stick": "right_stick",
+    "start_through_launcher": "on",
+    "steam_features": "online"
   },
   "locked": [],
   "executable": "Fallout4.exe",
   "community": {
     "format_version": 1,
     "title": "Skip the launcher",
-    "tested_kit": "0.10",
+    "tested_kit": "0.51",
     "tested_firmware": "13.60",
-    "tested_date": "2026-10-14",
+    "tested_date": "2026-12-29",
     "status": "works",
     "notes": "Playden picks Fallout4Launcher.exe on its own. From the maintainer's test on the compatibility list.",
     "author": "leolobato",
-    "contributors": []
+    "contributors": [
+      "Thefurrygamer95"
+    ]
   }
 }
