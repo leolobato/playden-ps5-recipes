@@ -1,0 +1,26 @@
+{
+  "recipe_id": "community-steam-2379910-pointer-and-camera-layout",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2379910",
+    "name": "Dystopika"
+  },
+  "name": "Dystopika",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = mouse:right;square = key:shift;triangle = key:alt;l1 = key:q;r1 = key:e;l2 = key:minus;r2 = key:equals;l3 = key:f;r3 = key:ctrl;up = mouse:wheel_up;down = mouse:wheel_down;left = key:z;right = key:x;options = key:escape;create = none;touchpad_left = key:tab;touchpad_right = key:f5;left_stick = mouse;left_stick_speed = 1200;right_stick = keys;right_stick_keys = w,s,a,d"
+  },
+  "locked": [],
+  "community": {
+    "format_version": 2,
+    "title": "Pointer and camera layout",
+    "tested_kit": "0.52",
+    "tested_firmware": "13.60",
+    "tested_date": "2026-12-29",
+    "status": "works",
+    "notes": "Left stick moves the pointer, Cross clicks and drags, Circle changes the building type (hold it and move the left stick to turn and tilt the camera). Right stick pans, L1/R1 rotate, L2/R2 zoom, D-pad up/down zoom in steps, D-pad left/right undo and redo. Triangle held while dragging a building's base clones it, R3 snaps to the grid, L3 centers the camera, touchpad right saves, Options opens the menu.",
+    "author": "",
+    "contributors": []
+  }
+}
