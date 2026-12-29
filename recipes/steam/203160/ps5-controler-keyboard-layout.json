@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-203160-ps5-controler-keyboard-layout",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "203160",
+    "name": "Tomb Raider"
+  },
+  "name": "Tomb Raider",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Tomb Raider (GM)",
+      "executable": "TombRaider.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:space;circle = key:r;square = key:f;triangle = key:g;l1 = key:b;r1 = key:e;l2 = mouse:right;r2 = mouse:left;l3 = key:c;r3 = key:shift;up = key:q;down = key:1;left = key:2;right = key:3;options = key:escape;create = none;touchpad_left = none;touchpad_right = key:tab;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "TombRaider.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Keyboard and mouse layout for the DualSense",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.23",
+    "tested_date": "2026-12-28",
+    "status": "works",
+    "notes": "If up on leftstick doesnt work,change it in the game main menu setting by default is set to left mouse.ps pad=map,r1=interact,r3=shift,l1=block,r2=left mouse click,l3=crouch/shoulder change.The rest is familiar have fun :)",
+    "author": "Aohk",
+    "contributors": []
+  }
+}
