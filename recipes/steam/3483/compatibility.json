@@ -40,7 +40,7 @@
     "tested_firmware": "14.23",
     "tested_date": "2026-12-29",
     "status": "playable",
-    "notes": "Requires Steam.dll in game folder. Can be sourced fomr your own steam install directory on a pc or from playden",
+    "notes": "Needs Steam.dll in the game folder. Copy it from your own Steam folder on a PC, or from Playden.",
     "author": "",
     "contributors": []
   }
