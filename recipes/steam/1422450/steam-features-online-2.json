@@ -34,7 +34,7 @@
   "executable": "game/bin/win64/deadlock.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Steam features Online, 720p, 60 fps limit",
     "tested_kit": "0.51",
     "tested_firmware": "14.42",
     "tested_date": "2026-12-29",
