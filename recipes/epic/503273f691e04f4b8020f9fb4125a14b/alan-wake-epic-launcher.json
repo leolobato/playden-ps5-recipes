@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-epic-503273f691e04f4b8020f9fb4125a14b-alan-wake-epic-launcher",
+  "recipe_version": 1,
+  "game": {
+    "store": "epic",
+    "key": "503273f691e04f4b8020f9fb4125a14b",
+    "name": "Alan Wake"
+  },
+  "name": "Alan Wake",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "alanwake.exe",
+      "executable": "alanwake.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unknown",
+  "defaults": {
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "alanwake.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher",
+    "tested_kit": "0.51",
+    "tested_firmware": "11.40",
+    "tested_date": "2026-12-29",
+    "status": "works",
+    "notes": "Looks like starting it with launcher on fixes it",
+    "author": "Cifer",
+    "contributors": []
+  }
+}
