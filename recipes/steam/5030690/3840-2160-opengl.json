@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-5030690-3840-2160-opengl",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "5030690",
+    "name": "Crooked Crumbs"
+  },
+  "name": "Crooked Crumbs",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "CrookedCrumbs.exe",
+      "executable": "CrookedCrumbs.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "d3d11,d3d12,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "playstation",
+    "resolution": "3840x2160",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "CrookedCrumbs.exe",
+  "community": {
+    "format_version": 1,
+    "title": "OpenGL, 4K, PlayStation controller",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.40",
+    "tested_date": "2026-12-28",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
