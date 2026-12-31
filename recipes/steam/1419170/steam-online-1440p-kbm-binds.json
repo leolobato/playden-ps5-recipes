@@ -1,0 +1,51 @@
+{
+  "recipe_id": "community-steam-1419170-steam-online-1440p-kbm-binds",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1419170",
+    "name": "My Singing Monsters"
+  },
+  "name": "My Singing Monsters",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "MySingingMonsters.exe",
+      "executable": "MySingingMonsters.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "dxgi",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = key:enter;circle = none;square = none;triangle = key:escape;l1 = none;r1 = none;l2 = mouse:right;r2 = mouse:left;l3 = none;r3 = none;up = none;down = none;left = none;right = none;options = none;create = none;touchpad_left = none;touchpad_right = none;left_stick = none;right_stick = mouse",
+    "frame_latency": "2",
+    "frame_limit": "120",
+    "refresh": "120",
+    "reported_gpu": "amd",
+    "reported_vram": "2048",
+    "resolution": "2560x1440",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "MySingingMonsters.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam online, 1440p, KBM binds",
+    "tested_kit": "0.53",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-31",
+    "status": "works",
+    "notes": "Must be connected to internet, R2 is LMB, L2 is RMB, Tri is Esc and R3 is pointer move",
+    "author": "",
+    "contributors": []
+  }
+}
