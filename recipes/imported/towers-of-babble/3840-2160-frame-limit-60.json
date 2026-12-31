@@ -1,0 +1,49 @@
+{
+  "recipe_id": "community-imported-towers-of-babble-3840-2160-frame-limit-60",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "towers-of-babble",
+    "name": "Towers of Babble"
+  },
+  "name": "Towers of Babble",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "TowersOfBabble.exe",
+      "executable": "TowersOfBabble.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "keyboard",
+    "controller_layout": "cross = mouse:left;circle = key:backspace;square = mouse:right;triangle = mouse:middle;l1 = none;r1 = none;l2 = none;r2 = key:enter;l3 = none;r3 = none;up = mouse:wheel_up;down = mouse:wheel_down;left = none;right = none;options = key:escape;create = none;touchpad_left = none;touchpad_right = none;left_stick = mouse;left_stick_speed = 900;right_stick = none",
+    "frame_limit": "60",
+    "microphone": "off",
+    "resolution": "3840x2160",
+    "steam_features": "emulate",
+    "text_scale": "144"
+  },
+  "locked": [],
+  "executable": "TowersOfBabble.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Mouse layout, 4K, 60 fps limit",
+    "tested_kit": "0.52",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-29",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
