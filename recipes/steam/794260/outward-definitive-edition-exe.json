@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-794260-outward-definitive-edition-exe",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "794260",
+    "name": "Outward"
+  },
+  "name": "Outward",
+  "launch_entries": [
+    {
+      "id": "launch-2",
+      "label": "Outward - Definitive Edition",
+      "executable": "Outward_Defed/Outward Definitive Edition.exe",
+      "working_directory": "",
+      "arguments": "",
+      "in_install_root": true
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "playstation",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Outward_Defed/Outward Definitive Edition.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Definitive Edition, Online, PlayStation controller",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.23",
+    "tested_date": "2026-12-28",
+    "status": "works",
+    "notes": "Change the game from outward exe to definitive/ps5 controlers work fine/online works  ",
+    "author": "Aohk",
+    "contributors": []
+  }
+}
