@@ -1,0 +1,46 @@
+{
+  "recipe_id": "community-steam-1092710-controller-layout-custom",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1092710",
+    "name": "Hello Neighbor Alpha 1"
+  },
+  "name": "Hello Neighbor Alpha 1",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "HelloNeighborReborn-Win64-Shipping.exe",
+      "executable": "HelloNeighborReborn/Binaries/Win64/HelloNeighborReborn-Win64-Shipping.exe",
+      "working_directory": "HelloNeighborReborn/Binaries/Win64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx11",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal",
+  "defaults": {
+    "controller": "xinput",
+    "controller_layout": "cross = key:f;circle = key:space;square = key:e;triangle = mouse:left;l1 = key:shift;r1 = key:ctrl;l2 = mouse:right;r2 = mouse:left;l3 = key:z;r3 = key:c;up = key:3;down = key:1;left = key:2;right = key:4;options = key:escape;create = pad:back;touchpad_left = key:enter;touchpad_right = key:space;left_stick = keys;left_stick_keys = w,s,a,d;right_stick = mouse",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "HelloNeighborReborn/Binaries/Win64/HelloNeighborReborn-Win64-Shipping.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Custom button layout",
+    "tested_kit": "0.51",
+    "tested_firmware": "13.42",
+    "tested_date": "2026-12-31",
+    "status": "works",
+    "notes": "",
+    "author": "eggmuncher",
+    "contributors": []
+  }
+}
