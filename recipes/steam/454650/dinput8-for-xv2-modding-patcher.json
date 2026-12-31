@@ -37,7 +37,7 @@
     "tested_firmware": "14.23",
     "tested_date": "2026-12-29",
     "status": "works",
-    "notes": "Grab the dinput8 file from XV2 patcher, download xv2 to pc temporarily to get the correct folders, then ftp the folders to PS5",
+    "notes": "Needs files copied by hand: the dinput8.dll of XV2 Patcher and your mod folders, put in the game folder on the PS5 over FTP.",
     "author": "VoxelRenegade",
     "contributors": []
   }
