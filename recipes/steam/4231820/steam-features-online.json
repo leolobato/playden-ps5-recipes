@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-steam-4231820-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "4231820",
+    "name": "Castlevania: Belmont's Curse"
+  },
+  "name": "Castlevania: Belmont's Curse",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Castlevania Belmont's Curse.exe",
+      "executable": "Castlevania Belmont's Curse.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-force-d3d11 {resolution}",
+  "resolution_arguments": "-screen-width {w} -screen-height {h}",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unity-il2cpp,d3d11,d3d12,d3d9,dxgi,opengl,vulkan,steam-stub",
+  "defaults": {
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Castlevania Belmont's Curse.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.52",
+    "tested_firmware": "12.02",
+    "tested_date": "2026-12-31",
+    "status": "works",
+    "notes": "",
+    "author": "Barnaby Jones",
+    "contributors": []
+  }
+}
