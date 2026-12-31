@@ -32,7 +32,7 @@
   "executable": "bms.exe",
   "community": {
     "format_version": 1,
-    "title": "120 Hz on, Frame limit 60",
+    "title": "120 Hz with a 60 fps limit",
     "tested_kit": "0.52",
     "tested_firmware": "14.23",
     "tested_date": "2026-12-30",
