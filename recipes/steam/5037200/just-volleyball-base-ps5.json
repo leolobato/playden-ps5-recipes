@@ -26,7 +26,6 @@
   "detected": "godot,d3d11,d3d12,dxgi,opengl,vulkan",
   "defaults": {
     "controller": "playstation",
-    "resolution": "3840x2160",
     "steam_features": "online",
     "syscall_dispatch": "off"
   },
