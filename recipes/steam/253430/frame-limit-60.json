@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-253430-frame-limit-60",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "253430",
+    "name": "CastleMiner Z"
+  },
+  "name": "CastleMiner Z",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "CastleMinerZ.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "xna",
+  "defaults": {
+    "frame_limit": "60",
+    "steam_features": "emulate",
+    "touchpad_hold": "mouse"
+  },
+  "locked": [],
+  "executable": "CastleMinerZ.exe",
+  "community": {
+    "format_version": 1,
+    "title": "60 fps limit, touchpad hold for the mouse",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.23",
+    "tested_date": "2026-12-30",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
