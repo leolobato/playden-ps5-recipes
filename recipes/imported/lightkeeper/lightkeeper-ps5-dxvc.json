@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-imported-lightkeeper-lightkeeper-ps5-dxvc",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "lightkeeper",
+    "name": "Lightkeeper"
+  },
+  "name": "Lightkeeper",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "drloader-ps5.exe",
+      "executable": "build/loader/drloader-ps5.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unknown",
+  "defaults": {
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "build/loader/drloader-ps5.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Lightkeeper - PS5 DXVC Configuration",
+    "tested_kit": "0.52",
+    "tested_firmware": "13.60",
+    "tested_date": "2027-01-01",
+    "status": "works",
+    "notes": "There is no glitches now that it is set up properly",
+    "author": "Lee Hornby",
+    "contributors": []
+  }
+}
