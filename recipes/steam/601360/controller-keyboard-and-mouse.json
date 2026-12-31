@@ -34,7 +34,7 @@
   "executable": "bin/win64/revolution.exe",
   "community": {
     "format_version": 1,
-    "title": "Controller Keyboard and mouse mapping",
+    "title": "Keyboard and mouse layout for the DualSense",
     "tested_kit": "0.52",
     "tested_firmware": "14.42",
     "tested_date": "2026-12-30",
