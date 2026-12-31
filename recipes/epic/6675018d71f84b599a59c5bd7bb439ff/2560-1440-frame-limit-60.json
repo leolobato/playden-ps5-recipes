@@ -34,7 +34,7 @@
   "executable": "TheSpiritAndTheMouse.exe",
   "community": {
     "format_version": 1,
-    "title": "2560×1440, Frame limit 60",
+    "title": "1440p, 60 fps limit, PlayStation controller",
     "tested_kit": "0.52",
     "tested_firmware": "14.40",
     "tested_date": "2026-12-29",
