@@ -35,7 +35,7 @@
   "executable": "ROB RUN.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Online, 120 Hz, Wave64 shaders",
     "tested_kit": "0.52",
     "tested_firmware": "14.42",
     "tested_date": "2026-12-30",
