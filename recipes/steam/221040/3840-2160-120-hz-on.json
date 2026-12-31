@@ -35,7 +35,7 @@
   "executable": "BH6.exe",
   "community": {
     "format_version": 1,
-    "title": "3840×2160, 120 Hz on",
+    "title": "4K, 120 Hz, frame generation 2×",
     "tested_kit": "0.52",
     "tested_firmware": "14.40",
     "tested_date": "2026-12-30",
