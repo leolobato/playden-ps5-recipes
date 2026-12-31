@@ -33,7 +33,7 @@
   "executable": "CastleMinerZ.exe",
   "community": {
     "format_version": 1,
-    "title": "Frame limit 60",
+    "title": "60 fps limit, touchpad hold for the mouse",
     "tested_kit": "0.51",
     "tested_firmware": "14.23",
     "tested_date": "2026-12-30",
