@@ -31,7 +31,7 @@
   "executable": "ASBR.exe",
   "community": {
     "format_version": 1,
-    "title": "ASBR.exe",
+    "title": "Program ASBR.exe, game's own Steam library",
     "tested_kit": "0.52",
     "tested_firmware": "14.42",
     "tested_date": "2026-12-30",
