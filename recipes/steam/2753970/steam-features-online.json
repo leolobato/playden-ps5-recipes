@@ -1,0 +1,44 @@
+{
+  "recipe_id": "community-steam-2753970-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2753970",
+    "name": "MARVEL Cosmic Invasion"
+  },
+  "name": "MARVEL Cosmic Invasion",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Game.exe",
+      "executable": "Game.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "xna",
+  "defaults": {
+    "resolution": "3840x2160",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "Game.exe",
+  "community": {
+    "format_version": 1,
+    "title": "DXVK, Online, 4K",
+    "tested_kit": "0.52",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-30",
+    "status": "works",
+    "notes": "",
+    "author": "Matt",
+    "contributors": []
+  }
+}
