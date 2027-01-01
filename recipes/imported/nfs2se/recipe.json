@@ -1,0 +1,43 @@
+{
+  "recipe_id": "community-imported-nfs2se-recipe",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "nfs2se",
+    "name": "NFS2SE"
+  },
+  "name": "NFS2SE",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "NFS2SEN.EXE",
+      "executable": "NFS2SEN.EXE",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "auto",
+  "detected": "ddraw,watcom",
+  "defaults": {
+    "cpu": "translator",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "NFS2SEN.EXE",
+  "community": {
+    "format_version": 1,
+    "tested_kit": "0.53",
+    "tested_firmware": "14.42",
+    "tested_date": "2027-01-01",
+    "status": "broken",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
