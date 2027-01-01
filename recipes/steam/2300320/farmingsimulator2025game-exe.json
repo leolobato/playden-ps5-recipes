@@ -32,7 +32,7 @@
   "executable": "x64/FarmingSimulator2025Game.exe",
   "community": {
     "format_version": 1,
-    "title": "FarmingSimulator2025Game.exe",
+    "title": "Program FarmingSimulator2025Game.exe, vkd3d-proton",
     "tested_kit": "0.51",
     "tested_firmware": "14.23",
     "tested_date": "2026-12-31",
