@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-imported-the-elder-scrolls-iv-oblivion-remastered-start-through-a-launcher-on",
+  "recipe_version": 1,
+  "game": {
+    "store": "imported",
+    "key": "the-elder-scrolls-iv-oblivion-remastered",
+    "name": "The Elder Scrolls IV - Oblivion Remastered"
+  },
+  "name": "The Elder Scrolls IV - Oblivion Remastered",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "OblivionRemastered.exe",
+      "executable": "OblivionRemastered.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "-dx12",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "unreal5,dx12",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "framegen": "2",
+    "launcher_controller_preset": "gamepad",
+    "start_through_launcher": "on",
+    "steam_features": "steamclient"
+  },
+  "locked": [],
+  "executable": "OblivionRemastered.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Start through a launcher on",
+    "tested_kit": "0.53",
+    "tested_firmware": "11.60",
+    "tested_date": "2027-01-01",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
