@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-5037200-just-volleyball-base-ps5",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "5037200",
+    "name": "just volleyball"
+  },
+  "name": "just volleyball",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "volleyball.exe",
+      "executable": "volleyball.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "--rendering-driver vulkan",
+  "resolution_arguments": "",
+  "dll_overrides": "",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "opengl",
+  "detected": "godot,d3d11,d3d12,dxgi,opengl,vulkan",
+  "defaults": {
+    "controller": "playstation",
+    "steam_features": "online",
+    "syscall_dispatch": "off"
+  },
+  "locked": [],
+  "executable": "volleyball.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Vulkan renderer, Online, PlayStation controller",
+    "tested_kit": "0.52",
+    "tested_firmware": "14.42",
+    "tested_date": "2026-12-31",
+    "status": "works",
+    "notes": "best settings so far",
+    "author": "",
+    "contributors": []
+  }
+}
