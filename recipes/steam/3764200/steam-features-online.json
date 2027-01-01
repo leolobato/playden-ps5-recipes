@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-3764200-steam-features-online",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "3764200",
+    "name": "Resident Evil Requiem"
+  },
+  "name": "Resident Evil Requiem",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "re9.exe",
+      "executable": "re9.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d12,dxgi",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "frame_limit": "60",
+    "resolution": "3840x2160",
+    "steam_features": "online",
+    "syscall_dispatch": "on"
+  },
+  "locked": [],
+  "executable": "re9.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online (experimental)",
+    "tested_kit": "0.53",
+    "tested_firmware": "13.60",
+    "tested_date": "2027-01-01",
+    "status": "works",
+    "notes": "",
+    "author": "Hybrid225",
+    "contributors": []
+  }
+}
