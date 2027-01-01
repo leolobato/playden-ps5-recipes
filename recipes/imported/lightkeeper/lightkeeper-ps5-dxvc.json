@@ -31,7 +31,7 @@
   "executable": "build/loader/drloader-ps5.exe",
   "community": {
     "format_version": 1,
-    "title": "Lightkeeper - PS5 DXVC Configuration",
+    "title": "DXVK",
     "tested_kit": "0.52",
     "tested_firmware": "13.60",
     "tested_date": "2027-01-01",
