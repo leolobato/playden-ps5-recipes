@@ -36,7 +36,7 @@
   "executable": "Moeka.exe",
   "community": {
     "format_version": 1,
-    "title": "2560×1440, 120 Hz on",
+    "title": "1440p, 120 Hz, frame generation 3×",
     "tested_kit": "0.51",
     "tested_firmware": "13.60",
     "tested_date": "2027-01-01",
