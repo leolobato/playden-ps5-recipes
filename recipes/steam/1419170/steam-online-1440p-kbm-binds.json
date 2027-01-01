@@ -44,7 +44,7 @@
     "tested_firmware": "14.42",
     "tested_date": "2026-12-31",
     "status": "works",
-    "notes": "Must be connected to internet, R2 is LMB, L2 is RMB, Tri is Esc and R3 is pointer move",
+    "notes": "Needs an internet connection. The right stick moves the pointer, R2 is left click, L2 is right click, Triangle is Esc and Cross is Enter.",
     "author": "",
     "contributors": []
   }
