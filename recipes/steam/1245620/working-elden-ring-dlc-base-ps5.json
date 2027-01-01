@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-1245620-working-elden-ring-dlc-base-ps5",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1245620",
+    "name": "ELDEN RING"
+  },
+  "name": "ELDEN RING",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "eldenring.exe",
+      "executable": "Game/eldenring.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi,opengl,vulkan,easy-anti-cheat",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "microphone": "off",
+    "reported_vram": "4096",
+    "steam_features": "steamclient",
+    "syscall_dispatch": "on"
+  },
+  "locked": [],
+  "executable": "Game/eldenring.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Working Elden Ring + DLC Base PS5",
+    "tested_kit": "0.53",
+    "tested_firmware": "14.42",
+    "tested_date": "2027-01-01",
+    "status": "playable",
+    "notes": "Change VRam, Starting Exe -Main",
+    "author": "nextcustomer",
+    "contributors": []
+  }
+}
