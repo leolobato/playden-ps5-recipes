@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-241930-start-through-a-launcher-on",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "241930",
+    "name": "Middle-earth™: Shadow of Mordor™"
+  },
+  "name": "Middle-earth™: Shadow of Mordor™",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "Launch",
+      "executable": "x64/ShadowOfMordor.exe",
+      "working_directory": "x64",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,dxgi,shared-section",
+  "defaults": {
+    "launcher_controller_preset": "gamepad",
+    "start_through_launcher": "on",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "x64/ShadowOfMordor.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Through its launcher, Online",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.10",
+    "tested_date": "2026-12-31",
+    "status": "works",
+    "notes": "",
+    "author": "",
+    "contributors": []
+  }
+}
