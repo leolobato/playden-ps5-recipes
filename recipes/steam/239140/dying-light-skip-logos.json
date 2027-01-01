@@ -25,16 +25,18 @@
   "graphics": "dxvk",
   "detected": "d3d11,d3d9,ddraw,dxgi",
   "defaults": {
-    "steam_features": "emulate"
+    "launcher_controller_preset": "gamepad",
+    "start_through_launcher": "on",
+    "steam_features": "online"
   },
   "locked": [],
   "executable": "DyingLightGame.exe",
   "community": {
     "format_version": 1,
     "title": "Dying Light - Skip Logos",
-    "tested_kit": "0.24-dev.20261111.2",
-    "tested_firmware": "13.60",
-    "tested_date": "2026-11-11",
+    "tested_kit": "0.51",
+    "tested_firmware": "14.10",
+    "tested_date": "2026-12-29",
     "status": "works",
     "notes": "Skips the startup logos e.g. Nvidia",
     "author": "isaacm080",
