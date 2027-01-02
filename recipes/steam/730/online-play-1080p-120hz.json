@@ -38,7 +38,7 @@
     "tested_firmware": "14.22",
     "tested_date": "2027-01-01",
     "status": "untested",
-    "notes": "Modifies Video Settings To Enable 120hz And Enables Online Play (Homescreen Too!)",
+    "notes": "Turns on 120 Hz and Steam features = Online. Matches against bots work; matchmaking on VAC servers does not.",
     "author": "",
     "contributors": []
   }
