@@ -40,7 +40,7 @@
     "tested_firmware": "14.42",
     "tested_date": "2027-01-01",
     "status": "playable",
-    "notes": "Change VRam, Starting Exe -Main",
+    "notes": "Starts Game/eldenring.exe directly, without Easy Anti-Cheat, so there is no online play.",
     "author": "nextcustomer",
     "contributors": []
   }
