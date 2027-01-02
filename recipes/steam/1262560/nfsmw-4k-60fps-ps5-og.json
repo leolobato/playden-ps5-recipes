@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-1262560-nfsmw-4k-60fps-ps5-og",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "1262560",
+    "name": "Need for Speed™ Most Wanted"
+  },
+  "name": "Need for Speed™ Most Wanted",
+  "launch_entries": [
+    {
+      "id": "publisher",
+      "label": "NFS13.exe",
+      "executable": "NFS13.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe32",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,dxgi",
+  "defaults": {
+    "frame_limit": "60",
+    "resolution": "3840x2160",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "NFS13.exe",
+  "community": {
+    "format_version": 1,
+    "title": "NFSMW 4K 60FPS - PS5 OG",
+    "tested_kit": "0.54",
+    "tested_firmware": "13.60",
+    "tested_date": "2027-01-02",
+    "status": "works",
+    "notes": "4K Resolution, High Resolution Textures: ON, Motion blur: None, Shadow level: Medium, Headlight shadows: ON, Ambient occlusion: Medium, Reflection detail: Medium, VFX detail: Low, Geometry detail: Low, Light scattering: ON, Super sampling: OFF. Tested On PS5 OG Disc Edition, Installed on 2TB Adata Legend 960 PCIE 4 M.2.",
+    "author": "ThiccBathtub",
+    "contributors": []
+  }
+}
