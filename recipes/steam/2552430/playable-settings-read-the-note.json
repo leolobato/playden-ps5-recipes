@@ -35,7 +35,7 @@
   "executable": "KINGDOM HEARTS FINAL MIX.exe",
   "community": {
     "format_version": 1,
-    "title": "Playable settings, READ THE NOTE !!!",
+    "title": "Starts Kingdom Hearts directly, cutscenes are black",
     "tested_kit": "0.54",
     "tested_firmware": "14.42",
     "tested_date": "2027-01-02",
