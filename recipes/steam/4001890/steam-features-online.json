@@ -32,7 +32,7 @@
   "executable": "How to Fish/How to Fish.exe",
   "community": {
     "format_version": 1,
-    "title": "Steam features Online (experimental)",
+    "title": "Steam features Online",
     "tested_kit": "0.51",
     "tested_firmware": "13.60",
     "tested_date": "2027-01-01",
