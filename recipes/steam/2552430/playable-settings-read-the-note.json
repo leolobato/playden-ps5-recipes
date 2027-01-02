@@ -1,0 +1,47 @@
+{
+  "recipe_id": "community-steam-2552430-playable-settings-read-the-note",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "2552430",
+    "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
+  },
+  "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+  "launch_entries": [
+    {
+      "id": "program",
+      "label": "KINGDOM HEARTS FINAL MIX.exe",
+      "executable": "KINGDOM HEARTS FINAL MIX.exe",
+      "working_directory": "",
+      "arguments": ""
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n;d3d12,d3d12core=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d12,dxgi,shared-section,steam-stub",
+  "defaults": {
+    "d3d12": "vkd3d-proton",
+    "refresh": "120",
+    "resolution": "3840x2160",
+    "start_through_launcher": "on",
+    "steam_features": "emulate"
+  },
+  "locked": [],
+  "executable": "KINGDOM HEARTS FINAL MIX.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Starts Kingdom Hearts directly, cutscenes are black",
+    "tested_kit": "0.54",
+    "tested_firmware": "14.42",
+    "tested_date": "2027-01-02",
+    "status": "playable",
+    "notes": "Change the program and choose the game .exe you want, cutscenes are blacksceen and no fix for now, watch the cutscenes on internet | To hide the cursor move at the bottom right the mouse cursor and hold 3seconds the touchpad to return in controller mode | To have playstation icons In-Game Settings -> Gamepad -> Button Icons -> Type 2 | Have fun :)",
+    "author": "Slownii",
+    "contributors": []
+  }
+}
