@@ -1,0 +1,45 @@
+{
+  "recipe_id": "community-steam-730-online-play-1080p-120hz",
+  "recipe_version": 1,
+  "game": {
+    "store": "steam",
+    "key": "730",
+    "name": "Counter-Strike 2"
+  },
+  "name": "Counter-Strike 2",
+  "launch_entries": [
+    {
+      "id": "launch-1",
+      "label": "cs2.exe",
+      "executable": "game/bin/win64/cs2.exe",
+      "working_directory": "",
+      "arguments": "-steam",
+      "in_install_root": true
+    }
+  ],
+  "arguments": "",
+  "resolution_arguments": "",
+  "dll_overrides": "d3d8,d3d9,d3d10core,d3d11,dxgi=n",
+  "architecture": "pe64",
+  "runtime": "wine-wow64",
+  "prefix": "game",
+  "graphics": "dxvk",
+  "detected": "d3d11,d3d9,dxgi",
+  "defaults": {
+    "refresh": "120",
+    "steam_features": "online"
+  },
+  "locked": [],
+  "executable": "game/bin/win64/cs2.exe",
+  "community": {
+    "format_version": 1,
+    "title": "Steam features Online, 120 Hz",
+    "tested_kit": "0.53",
+    "tested_firmware": "14.22",
+    "tested_date": "2027-01-01",
+    "status": "untested",
+    "notes": "Turns on 120 Hz and Steam features = Online. Matches against bots work; matchmaking on VAC servers does not.",
+    "author": "",
+    "contributors": []
+  }
+}
