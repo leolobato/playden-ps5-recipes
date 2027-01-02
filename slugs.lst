@@ -83,6 +83,7 @@ steam/239140 dying-light-skip-logos
 steam/239250 program-clos2-exe
 steam/240720 controller-keyboard-and-mouse
 steam/241560 steam-features-game-s-own-files
+steam/241930 start-through-a-launcher-on
 steam/242760 launcher
 steam/242760 the-forest
 steam/244430 mouse
@@ -156,6 +157,7 @@ steam/645630 3840-2160-controller-preset
 steam/645630 mouse-preset
 steam/646570 slaythespire-exe-120-hz-on
 steam/674750 steam-features-online
+steam/674940 steam-features-online
 steam/690640 through-its-launcher
 steam/692850 steam-features-online
 steam/696180 mouse-launcher
@@ -211,6 +213,7 @@ steam/1374860 steam-features-online
 steam/1375400 vkd3d
 steam/1381770 fortune-summoner-english
 steam/1401590 library-override-gfnruntimesdk
+steam/1419170 steam-online-1440p-kbm-binds
 steam/1422450 steam-features-online-2
 steam/1443200 class-of-09-main-menu-buggy
 steam/1546860 mouse
@@ -249,6 +252,7 @@ steam/2208570 start-through-a-launcher-on
 steam/2215430 no-launcher-1080p
 steam/2238900 2560-1440
 steam/2246340 steam-features-online
+steam/2300320 farmingsimulator2025game-exe
 steam/2333000 silver-pines
 steam/2379910 pointer-and-camera-layout
 steam/2400430 steam-features-online-reported-a
@@ -298,6 +302,7 @@ steam/3788110 steam-features-online
 steam/3794610 playstation-controller
 steam/3850550 steam-features-online-mouse-pres
 steam/4150720 steam-features-online
+steam/4231820 steam-features-online
 steam/4244510 controller-playstation
 steam/4262460 steam-features-online
 steam/4262460 steam-features-online-2
@@ -311,7 +316,9 @@ steam/4704690 steam-features-online
 steam/4733990 through-its-launcher-mouse-prese
 steam/4841090 own-steam-files
 steam/5030690 3840-2160-opengl
+steam/5037200 just-volleyball-base-ps5
 steam/5186670 gamepad-preset
+steam/5214090 steam-features-online
 steam/5267440 works-online
 steam/5283790 steam-features-online
 steam/5472090 playstation-controller
@@ -340,6 +347,7 @@ imported/colin-mcrae-rally-2 start-through-a-launcher-on-3840
 imported/conker-s-bad-fur-day conker-s-bad-fur-day-recomp
 imported/dark-deception chronbox
 imported/diddy-kong-racing diddy-kong-racing-recompiled
+imported/dino-crisis-rebirth dino-crisis-rebirth-demo-with
 imported/dmc-devil-may-cry recipe
 imported/dont-starve steam-features-game-s-own-files
 imported/door-kickers-action-squad pizle
@@ -350,12 +358,14 @@ imported/god-hand-rearmed recomp-works
 imported/gtaiv gta-4
 imported/hello-neighbor-2-alpha-1 start-through-a-launcher-on
 imported/hollow-knight-silksong controller-preset-gamepad
+imported/lightkeeper lightkeeper-ps5-dxvc
 imported/marvels-avengers controller-preset-gamepad
 imported/max-payne-3 3840-2160
 imported/medal-of-honor-2010 3840-2160-120-hz-on
 imported/metal-gear-rising chronbox
 imported/midnight-club-3-dub-edition frame-generation-2
 imported/mixtape mixtape-wingdk-shipping-exe
+imported/moeka-exposed 2560-1440-120-hz-on
 imported/moonlighter-2-the-endless-vault 120-hz-on
 imported/moonlighter-2-the-endless-vault ps
 imported/naruto-ultimate-ninja-storm nsuns1-exe
@@ -376,6 +386,7 @@ imported/rush-the-rock projectr
 imported/ryse-son-of-rome 3840-2160-frame-generation-2
 imported/schedule-i recipe
 imported/sephiria 2560-1440-120-hz-on
+imported/sf2hd sf2-hd
 imported/stage-tour stage-tour
 imported/super-smash-bros-crusade-0-9-4a controller-keyboard-and-mouse
 imported/the-complex-expedition thecomplexexpedition-win64
