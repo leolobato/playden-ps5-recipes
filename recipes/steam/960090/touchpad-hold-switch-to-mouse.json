@@ -34,7 +34,7 @@
   "executable": "BloonsTD6.exe",
   "community": {
     "format_version": 1,
-    "title": "Touchpad hold Switch to Mouse",
+    "title": "Hold the touchpad for the mouse",
     "tested_kit": "0.53",
     "tested_firmware": "14.42",
     "tested_date": "2027-01-02",
